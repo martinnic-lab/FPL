@@ -2,7 +2,7 @@
   "entry_id": 1580840,
   "league_id": 602612,
   "league_name": "7ma Fantasy PL Cumbresina",
-  "collected_at_utc": "2026-11-28T16:54:48.975169+00:00",
+  "collected_at_utc": "2026-11-29T07:31:45.251201+00:00",
   "public_picks_gameweek": 12,
   "current_gameweek_finished": false,
   "private_live_squad_verified": false,
@@ -69,7 +69,7 @@
       "rank": 2,
       "entry": 4917458,
       "team": "Lumori F.C",
-      "total": 757,
+      "total": 758,
       "captain": "De Cuyper",
       "captain_id": 115,
       "squad_player_ids": [
@@ -122,7 +122,7 @@
       "rank": 3,
       "entry": 4271117,
       "team": "Garzenal",
-      "total": 750,
+      "total": 753,
       "captain": "Isak",
       "captain_id": 379,
       "squad_player_ids": [
@@ -178,7 +178,7 @@
       "rank": 4,
       "entry": 5775192,
       "team": "HereWeGo NewChamp",
-      "total": 736,
+      "total": 738,
       "captain": "Evanilson",
       "captain_id": 79,
       "squad_player_ids": [
@@ -232,7 +232,7 @@
       "rank": 5,
       "entry": 7463891,
       "team": "Seriedad FC",
-      "total": 716,
+      "total": 723,
       "captain": "Calvert-Lewin",
       "captain_id": 346,
       "squad_player_ids": [
@@ -286,7 +286,7 @@
       "rank": 6,
       "entry": 4679234,
       "team": "Erizera FC",
-      "total": 706,
+      "total": 708,
       "captain": "Isak",
       "captain_id": 379,
       "squad_player_ids": [
@@ -343,7 +343,7 @@
       "rank": 7,
       "entry": 8269262,
       "team": "TeLoEnclochoFC",
-      "total": 699,
+      "total": 701,
       "captain": "Evanilson",
       "captain_id": 79,
       "squad_player_ids": [
@@ -396,7 +396,7 @@
       "rank": 8,
       "entry": 8291516,
       "team": "Martinez United",
-      "total": 692,
+      "total": 693,
       "captain": "B.Fernandes",
       "captain_id": 426,
       "squad_player_ids": [
@@ -453,7 +453,7 @@
       "rank": 9,
       "entry": 4200227,
       "team": "Eze come, Eze go",
-      "total": 687,
+      "total": 689,
       "captain": "Evanilson",
       "captain_id": 79,
       "squad_player_ids": [
@@ -505,7 +505,7 @@
       "rank": 10,
       "entry": 1643878,
       "team": "King Alberto IV",
-      "total": 678,
+      "total": 682,
       "captain": "N.Jackson",
       "captain_id": 166,
       "squad_player_ids": [
@@ -611,9 +611,63 @@
     },
     {
       "rank": 12,
+      "entry": 2964830,
+      "team": "HakunaMateta",
+      "total": 667,
+      "captain": "N.Jackson",
+      "captain_id": 166,
+      "squad_player_ids": [
+        1,
+        4,
+        31,
+        40,
+        45,
+        68,
+        112,
+        124,
+        166,
+        249,
+        366,
+        411,
+        496,
+        504,
+        566
+      ],
+      "squad_names": [
+        "Barry",
+        "Gabriel",
+        "Groß",
+        "Haaland",
+        "Kinsky",
+        "Konsa",
+        "McGinn",
+        "N.Jackson",
+        "Raya",
+        "Rogers",
+        "Silva",
+        "Tavernier",
+        "Van Hecke",
+        "Vuskovic",
+        "Wirtz"
+      ],
+      "shared_with_me": 6,
+      "differentials_vs_me": [
+        "Gabriel",
+        "Groß",
+        "McGinn",
+        "Raya",
+        "Rogers",
+        "Silva",
+        "Van Hecke",
+        "Vuskovic",
+        "Wirtz"
+      ]
+    },
+    {
+      "rank": 13,
       "entry": 4779604,
       "team": "El Fiura",
-      "total": 662,
+      "total": 665,
       "captain": "N.Jackson",
       "captain_id": 166,
       "squad_player_ids": [
@@ -663,7 +717,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 14,
       "entry": 2972467,
       "team": "BETA FC",
       "total": 662,
@@ -717,64 +771,10 @@
       ]
     },
     {
-      "rank": 14,
-      "entry": 2964830,
-      "team": "HakunaMateta",
-      "total": 662,
-      "captain": "N.Jackson",
-      "captain_id": 166,
-      "squad_player_ids": [
-        1,
-        4,
-        31,
-        40,
-        45,
-        68,
-        112,
-        124,
-        166,
-        249,
-        366,
-        411,
-        496,
-        504,
-        566
-      ],
-      "squad_names": [
-        "Barry",
-        "Gabriel",
-        "Groß",
-        "Haaland",
-        "Kinsky",
-        "Konsa",
-        "McGinn",
-        "N.Jackson",
-        "Raya",
-        "Rogers",
-        "Silva",
-        "Tavernier",
-        "Van Hecke",
-        "Vuskovic",
-        "Wirtz"
-      ],
-      "shared_with_me": 6,
-      "differentials_vs_me": [
-        "Gabriel",
-        "Groß",
-        "McGinn",
-        "Raya",
-        "Rogers",
-        "Silva",
-        "Van Hecke",
-        "Vuskovic",
-        "Wirtz"
-      ]
-    },
-    {
       "rank": 15,
       "entry": 2984379,
       "team": "Premier Saiyans FC",
-      "total": 654,
+      "total": 656,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -828,7 +828,7 @@
       "rank": 16,
       "entry": 2974381,
       "team": "BertimoreFc",
-      "total": 649,
+      "total": 653,
       "captain": "N.Jackson",
       "captain_id": 166,
       "squad_player_ids": [
@@ -882,7 +882,7 @@
       "rank": 17,
       "entry": 1580840,
       "team": "Nicho11s",
-      "total": 640,
+      "total": 644,
       "captain": "N.Jackson",
       "captain_id": 166,
       "squad_player_ids": [
