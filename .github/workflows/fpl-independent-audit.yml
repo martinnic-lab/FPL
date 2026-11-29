@@ -1,5 +1,6 @@
 name: FPL independent data audit
 on:
+  pull_request:
   workflow_dispatch:
   schedule:
     - cron: '15 12,17,21 * * *'
