@@ -8,6 +8,9 @@ from scripts.scenario import lineup
 
 def make_report(official,external):
     squad=official.get("players",[])
+    if len(squad)==15 and [sum(p.get("position")==k for p in squad) for k in range(1,5)] != [2,5,5,3]:
+        return {"status":"BLOCKED","reason":"invalid_official_position_composition",
+                "transfer_recommendation_authorized":False,"sources":{}}
     sources={}
     for name,model in external.get("providers",{}).items():
         values={str(k):v for k,v in model.get("players",{}).items()}

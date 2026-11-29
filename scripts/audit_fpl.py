@@ -28,6 +28,8 @@ def audit(snapshot, bootstrap, fixtures, live, now=None):
     if upcoming and snapshot.get("next_gameweek") != upcoming["id"]: issues.append("next_gameweek_mismatch")
     if upcoming and snapshot.get("next_deadline_utc") != upcoming["deadline_time"]: issues.append("deadline_mismatch")
     live_by_id = {e["id"]:e for e in (live or {}).get("elements",[])}
+    squad_ids=[old["id"] for old in snapshot.get("squad",[])]
+    if len(set(squad_ids))!=len(squad_ids):issues.append("duplicate_squad_player_ids")
     for old in snapshot.get("squad",[]):
         p=elements.get(old["id"])
         if not p:
@@ -40,6 +42,8 @@ def audit(snapshot, bootstrap, fixtures, live, now=None):
         players.append({"id":p["id"],"name":p["web_name"],"club":club,"position":p["element_type"],
                         "price_tenths":p["now_cost"],"status":p["status"],"news":p.get("news",""),
                         "live_minutes":minutes,"live_points":stats.get("total_points")})
+    if len(players)==15 and [sum(p["position"]==k for p in players) for k in range(1,5)] != [2,5,5,3]:
+        issues.append("official_position_composition_invalid")
     future=[f for f in fixtures if f.get("event") and upcoming and f["event"]>=upcoming["id"] and not f.get("finished")]
     if not future: issues.append("future_fixtures_missing")
     if current and snapshot.get("current_gameweek")!=current["id"]: issues.append("current_gameweek_mismatch")
