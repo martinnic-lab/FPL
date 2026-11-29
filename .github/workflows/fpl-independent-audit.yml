@@ -1,0 +1,27 @@
+name: FPL independent data audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 12,17,21 * * *'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regression tests
+        run: python -m unittest discover -s tests -p 'test_audit_fpl.py' -v
+      - name: Official API audit
+        run: python -m scripts.audit_fpl --output /tmp/fpl-audit.json
+      - name: Attach audit artifact even on failed validation
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fpl-audit
+          path: /tmp/fpl-audit.json
+          if-no-files-found: warn
