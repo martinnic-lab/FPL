@@ -32,6 +32,12 @@ class AuditTests(unittest.TestCase):
         r=audit(snap(),boot(),fixtures(),{},NOW)
         self.assertFalse(r["recommendations_allowed"])
         self.assertIn("current_selling_prices_unverified",r["warnings"])
+    def test_duplicate_squad_ids_block(self):
+        r=audit(snap(),boot(),fixtures(),{},NOW)
+        self.assertIn("duplicate_squad_player_ids",r["errors"])
+    def test_official_position_composition_blocks(self):
+        r=audit(snap(),boot(),fixtures(),{},NOW)
+        self.assertIn("official_position_composition_invalid",r["errors"])
     def test_stale_snapshot_blocks(self):
         r=audit(snap(),boot(),fixtures(),{},NOW+dt.timedelta(hours=9))
         self.assertIn("snapshot_stale_over_6h",r["errors"])
