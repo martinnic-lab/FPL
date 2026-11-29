@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-11-29T07:31:35.164399Z",
+  "collected_at_utc": "2026-11-29T16:57:45.763110Z",
   "latest_public_squad_gameweek": 12,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -167,9 +167,9 @@
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 51,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
-      "chance_next_round": 75
+      "status": "a",
+      "news": "",
+      "chance_next_round": 100
     },
     {
       "id": 399,
