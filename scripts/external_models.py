@@ -59,7 +59,7 @@ def main():
     p.add_argument("--output",default="data/latest-external-model-audit.json")
     args=p.parse_args()
     audit=json.loads(pathlib.Path(args.official_audit).read_text())
-    ids={x["id"] for x in audit["players"]}
+    ids={x["id"] for x in audit.get("official_player_catalog",audit["players"])}
     payload=json.loads(pathlib.Path(args.forecasts).read_text())
     result=audit_forecasts(payload,ids)
     if audit["status"]=="BLOCKED":
