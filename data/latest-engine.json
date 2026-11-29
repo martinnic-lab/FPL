@@ -56,8 +56,8 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-11-29T18:30:16.316061+00:00",
-  "snapshot_collected_at_utc": "2026-11-29T18:30:15.953981Z",
+  "generated_at_utc": "2026-11-29T21:05:13.355346+00:00",
+  "snapshot_collected_at_utc": "2026-11-29T21:05:12.980553Z",
   "public_squad_gw": 12,
   "forecast_gameweeks": [
     13

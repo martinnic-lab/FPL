@@ -1,6 +1,6 @@
 {
   "entry_id": 1580840,
-  "collected_at_utc": "2026-11-29T18:30:16.556065+00:00",
+  "collected_at_utc": "2026-11-29T21:05:13.743448+00:00",
   "source": "https://fantasy.premierleague.com/api/entry/1580840/",
   "classic": [
     {
@@ -8442,8 +8442,8 @@
           "entry": 3254717,
           "team": "Guacari City FC",
           "manager": "Carlos Santamaria",
-          "total": 711,
-          "event_total": 39
+          "total": 710,
+          "event_total": 38
         },
         {
           "rank": 22,
@@ -8610,8 +8610,8 @@
           "entry": 3150666,
           "team": "Athletic-Hampton Utd",
           "manager": "Fernando Cardenas",
-          "total": 570,
-          "event_total": 41
+          "total": 569,
+          "event_total": 40
         },
         {
           "rank": 43,
