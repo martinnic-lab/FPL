@@ -31,6 +31,15 @@ jobs:
         run: python -m scripts.refresh_snapshot --output /tmp/fpl-public.json
       - name: Official API audit
         run: python -m scripts.audit_fpl --snapshot /tmp/fpl-public.json --output /tmp/fpl-audit.json
+      - name: Collect two independent external projection sources
+        if: always()
+        run: python -m scripts.collect_external --output /tmp/fpl-models.json
+      - name: Generate research report (never authorizes transfers)
+        if: always()
+        run: |
+          if [ -f /tmp/fpl-audit.json ] && [ -f /tmp/fpl-models.json ]; then
+            python -m scripts.research_report --official /tmp/fpl-audit.json --external /tmp/fpl-models.json --output /tmp/fpl-research.json
+          fi
       - name: Attach audit artifact even on failed validation
         if: always()
         uses: actions/upload-artifact@v4
@@ -39,4 +48,6 @@ jobs:
           path: |
             /tmp/fpl-audit.json
             /tmp/fpl-public.json
+            /tmp/fpl-models.json
+            /tmp/fpl-research.json
           if-no-files-found: warn
