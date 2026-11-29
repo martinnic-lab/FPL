@@ -27,12 +27,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Refresh current public squad from official API
+        run: python -m scripts.refresh_snapshot --output /tmp/fpl-public.json
       - name: Official API audit
-        run: python -m scripts.audit_fpl --output /tmp/fpl-audit.json
+        run: python -m scripts.audit_fpl --snapshot /tmp/fpl-public.json --output /tmp/fpl-audit.json
       - name: Attach audit artifact even on failed validation
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: fpl-audit
-          path: /tmp/fpl-audit.json
+          path: |
+            /tmp/fpl-audit.json
+            /tmp/fpl-public.json
           if-no-files-found: warn
