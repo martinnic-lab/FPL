@@ -1,13 +1,13 @@
 {
   "entry_id": 1580840,
-  "collected_at_utc": "2026-11-29T21:12:20.772350+00:00",
+  "collected_at_utc": "2026-11-30T02:39:07.075707+00:00",
   "source": "https://fantasy.premierleague.com/api/entry/1580840/",
   "classic": [
     {
       "league_id": 1774,
       "league_name": "Fantasy Football Scout Members",
       "standings_source": "https://fantasy.premierleague.com/api/leagues-classic/1774/standings/",
-      "my_position": 10033,
+      "my_position": 10036,
       "my_total": null,
       "entries_fetched": 1000,
       "complete": false,
@@ -4966,14 +4966,6 @@
         },
         {
           "rank": 613,
-          "entry": 425114,
-          "team": "Hotel…? Thiago",
-          "manager": "Max Whitlock",
-          "total": 799,
-          "event_total": 60
-        },
-        {
-          "rank": 613,
           "entry": 658715,
           "team": "It's coming home",
           "manager": "Mohammad Kawzaa",
@@ -5013,7 +5005,7 @@
           "event_total": 53
         },
         {
-          "rank": 626,
+          "rank": 625,
           "entry": 15797,
           "team": "Smiley's People",
           "manager": "Richard Waters",
@@ -5021,7 +5013,7 @@
           "event_total": 59
         },
         {
-          "rank": 626,
+          "rank": 625,
           "entry": 250826,
           "team": "Peaky Reijnders",
           "manager": "Rony obure",
@@ -5029,7 +5021,7 @@
           "event_total": 80
         },
         {
-          "rank": 626,
+          "rank": 625,
           "entry": 1376578,
           "team": "Zorba FC",
           "manager": "Stephanos Koutentis",
@@ -5037,7 +5029,7 @@
           "event_total": 64
         },
         {
-          "rank": 629,
+          "rank": 628,
           "entry": 5176639,
           "team": "Monster Munchers",
           "manager": "Joe Beaney",
@@ -5045,7 +5037,7 @@
           "event_total": 38
         },
         {
-          "rank": 630,
+          "rank": 629,
           "entry": 4312380,
           "team": "Jonesy FC",
           "manager": "Matt Jones",
@@ -5053,7 +5045,7 @@
           "event_total": 57
         },
         {
-          "rank": 631,
+          "rank": 630,
           "entry": 643680,
           "team": "McLovinRelegation",
           "manager": "Mark Becker",
@@ -5061,7 +5053,7 @@
           "event_total": 44
         },
         {
-          "rank": 631,
+          "rank": 630,
           "entry": 1507004,
           "team": "Lio's Superstars",
           "manager": "Lionel Jacobs",
@@ -5069,7 +5061,7 @@
           "event_total": 66
         },
         {
-          "rank": 631,
+          "rank": 630,
           "entry": 2818372,
           "team": "Frax™",
           "manager": "Mohamed Ali",
@@ -5077,7 +5069,7 @@
           "event_total": 50
         },
         {
-          "rank": 634,
+          "rank": 633,
           "entry": 5133,
           "team": "The Malouda Triangle",
           "manager": "BigMan Bakar",
@@ -5085,7 +5077,7 @@
           "event_total": 52
         },
         {
-          "rank": 634,
+          "rank": 633,
           "entry": 6893,
           "team": "Lanley Staurel Utd",
           "manager": "Ade Spencer",
@@ -5093,7 +5085,7 @@
           "event_total": 65
         },
         {
-          "rank": 634,
+          "rank": 633,
           "entry": 13444,
           "team": "Come On Lads!!!",
           "manager": "Olamilekan Akinola",
@@ -5101,7 +5093,7 @@
           "event_total": 76
         },
         {
-          "rank": 634,
+          "rank": 633,
           "entry": 268443,
           "team": "Sparky XI",
           "manager": "Brian Ewen",
@@ -5109,7 +5101,7 @@
           "event_total": 58
         },
         {
-          "rank": 634,
+          "rank": 633,
           "entry": 1559245,
           "team": "Lovin Engels Instead",
           "manager": "Paul Ward",
@@ -5117,7 +5109,7 @@
           "event_total": 58
         },
         {
-          "rank": 634,
+          "rank": 633,
           "entry": 1922368,
           "team": "SIR.M.MENIAWY",
           "manager": "Mohamed Miniawy",
@@ -5125,7 +5117,7 @@
           "event_total": 63
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 2244,
           "team": "Boldon Wanderers",
           "manager": "Gareth Mills",
@@ -5133,7 +5125,7 @@
           "event_total": 60
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 210344,
           "team": "The Bottle Jobs",
           "manager": "Dan Witcherley",
@@ -5141,7 +5133,7 @@
           "event_total": 58
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 349696,
           "team": "Mullet of Kintyre",
           "manager": "Jack Freeman",
@@ -5149,7 +5141,7 @@
           "event_total": 52
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 456296,
           "team": "Waterford",
           "manager": "Mario Maric",
@@ -5157,7 +5149,7 @@
           "event_total": 69
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 549698,
           "team": "Malware FC",
           "manager": "Ravi Mal",
@@ -5165,7 +5157,7 @@
           "event_total": 64
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 600699,
           "team": "Kenya Kowboys",
           "manager": "Talek Nightingale",
@@ -5173,7 +5165,7 @@
           "event_total": 48
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 1220519,
           "team": "Simon's Team",
           "manager": "Simon Bishop",
@@ -5181,7 +5173,7 @@
           "event_total": 48
         },
         {
-          "rank": 640,
+          "rank": 639,
           "entry": 4835674,
           "team": "Bosnian Kingdom",
           "manager": "Osman Škrebo",
@@ -5189,7 +5181,7 @@
           "event_total": 75
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 7693,
           "team": "Boomshakalaka",
           "manager": "Dale Richardson",
@@ -5197,7 +5189,7 @@
           "event_total": 66
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 105495,
           "team": "Los Blancos",
           "manager": "Milan Pavlovic",
@@ -5205,7 +5197,7 @@
           "event_total": 55
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 170151,
           "team": "On your left",
           "manager": "Raveen Singam",
@@ -5213,7 +5205,7 @@
           "event_total": 64
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 378459,
           "team": "Blackcats21",
           "manager": "John Rodgerson",
@@ -5221,7 +5213,7 @@
           "event_total": 58
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 642851,
           "team": "WorldStar United",
           "manager": "Scott Daniel",
@@ -5229,7 +5221,7 @@
           "event_total": 69
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 991461,
           "team": "Whipping Boys FC",
           "manager": "Piotrek S.",
@@ -5237,7 +5229,7 @@
           "event_total": 63
         },
         {
-          "rank": 648,
+          "rank": 647,
           "entry": 5217682,
           "team": "Birlesikyenikapi",
           "manager": "Hakan Gursan",
@@ -5245,7 +5237,7 @@
           "event_total": 79
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 15480,
           "team": "Panic Hitmen",
           "manager": "Bert Steen",
@@ -5253,7 +5245,7 @@
           "event_total": 63
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 77587,
           "team": "Pep Friction FC",
           "manager": "Jamie Johnson",
@@ -5261,7 +5253,7 @@
           "event_total": 61
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 186803,
           "team": "Lincolnite Imps",
           "manager": "Sacha Reeves",
@@ -5269,7 +5261,7 @@
           "event_total": 55
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 198221,
           "team": "Andy V",
           "manager": "Andrew Vautier",
@@ -5277,7 +5269,7 @@
           "event_total": 52
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 257040,
           "team": "Hardly Athletic",
           "manager": "Jerry McLaughlin",
@@ -5285,7 +5277,7 @@
           "event_total": 62
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 298332,
           "team": "Corn on the Kobbie",
           "manager": "Maanav Bhatia",
@@ -5293,7 +5285,7 @@
           "event_total": 60
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 336908,
           "team": "Jack Attack",
           "manager": "Jacques le Roux",
@@ -5301,7 +5293,7 @@
           "event_total": 63
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 338579,
           "team": "iyed's Team",
           "manager": "iyed Amara",
@@ -5309,7 +5301,7 @@
           "event_total": 44
         },
         {
-          "rank": 655,
+          "rank": 654,
           "entry": 4134763,
           "team": "Rowdy Rodri Piper",
           "manager": "Chris Skilton",
@@ -5317,7 +5309,7 @@
           "event_total": 59
         },
         {
-          "rank": 664,
+          "rank": 663,
           "entry": 6095863,
           "team": "Sound of the Tzolis",
           "manager": "Per Solberg",
@@ -5325,7 +5317,7 @@
           "event_total": 63
         },
         {
-          "rank": 665,
+          "rank": 664,
           "entry": 7553,
           "team": "Toasted Ekitikakes",
           "manager": "Steven Jones",
@@ -5333,7 +5325,7 @@
           "event_total": 58
         },
         {
-          "rank": 665,
+          "rank": 664,
           "entry": 5938890,
           "team": "KTBFFH",
           "manager": "Clyde Manuico",
@@ -5341,7 +5333,7 @@
           "event_total": 59
         },
         {
-          "rank": 667,
+          "rank": 666,
           "entry": 56700,
           "team": "Singhing Sensations",
           "manager": "Saurabh Singh",
@@ -5349,7 +5341,7 @@
           "event_total": 54
         },
         {
-          "rank": 668,
+          "rank": 667,
           "entry": 1187325,
           "team": "Rio. New Mo, huh?",
           "manager": "Hugh Mortimer",
@@ -5357,7 +5349,7 @@
           "event_total": 63
         },
         {
-          "rank": 668,
+          "rank": 667,
           "entry": 1692330,
           "team": "PrawnSandwichBrigade",
           "manager": "Jon Berry",
@@ -5365,7 +5357,7 @@
           "event_total": 41
         },
         {
-          "rank": 670,
+          "rank": 669,
           "entry": 1415802,
           "team": "Charis's Team",
           "manager": "Charis Neoptolemou",
@@ -5373,7 +5365,7 @@
           "event_total": 48
         },
         {
-          "rank": 670,
+          "rank": 669,
           "entry": 1671780,
           "team": "FC Darktribe",
           "manager": "Hafeez Mohd Zain",
@@ -5381,7 +5373,7 @@
           "event_total": 47
         },
         {
-          "rank": 672,
+          "rank": 671,
           "entry": 24512,
           "team": "FPL_The French",
           "manager": "Guillaume Duteil",
@@ -5389,7 +5381,7 @@
           "event_total": 50
         },
         {
-          "rank": 672,
+          "rank": 671,
           "entry": 128421,
           "team": "FPL WELLY",
           "manager": "Waleed Zahran",
@@ -5397,7 +5389,7 @@
           "event_total": 68
         },
         {
-          "rank": 672,
+          "rank": 671,
           "entry": 2234776,
           "team": "I am the one Andoni",
           "manager": "Samuel Foster",
@@ -5405,7 +5397,7 @@
           "event_total": 55
         },
         {
-          "rank": 672,
+          "rank": 671,
           "entry": 3074170,
           "team": "Another try",
           "manager": "Vladislav Stoyanov",
@@ -5413,7 +5405,7 @@
           "event_total": 51
         },
         {
-          "rank": 676,
+          "rank": 675,
           "entry": 15616,
           "team": "Ref Leppard",
           "manager": "Rob Jackson",
@@ -5421,7 +5413,7 @@
           "event_total": 58
         },
         {
-          "rank": 676,
+          "rank": 675,
           "entry": 45200,
           "team": "Tomasz's Team",
           "manager": "Tomasz Pycia",
@@ -5429,7 +5421,7 @@
           "event_total": 52
         },
         {
-          "rank": 676,
+          "rank": 675,
           "entry": 249588,
           "team": "Inertia FC",
           "manager": "Charles Richter",
@@ -5437,7 +5429,7 @@
           "event_total": 56
         },
         {
-          "rank": 676,
+          "rank": 675,
           "entry": 596731,
           "team": "Daniel's Team",
           "manager": "Daniel Sullivan",
@@ -5445,7 +5437,7 @@
           "event_total": 68
         },
         {
-          "rank": 676,
+          "rank": 675,
           "entry": 1754337,
           "team": "Iraola Coaster",
           "manager": "Nathan Thompson",
@@ -5453,7 +5445,7 @@
           "event_total": 55
         },
         {
-          "rank": 676,
+          "rank": 675,
           "entry": 4871605,
           "team": "Tzolucky fc",
           "manager": "Alexis Stamatopoulos",
@@ -5461,7 +5453,7 @@
           "event_total": 67
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 7111,
           "team": "最後まで",
           "manager": "Mohamed ElSalhi",
@@ -5469,7 +5461,7 @@
           "event_total": 59
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 17921,
           "team": "Isaked Before Break",
           "manager": "Oleksandr Parubets",
@@ -5477,7 +5469,7 @@
           "event_total": 71
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 88100,
           "team": "ƭαรɱαɳเαɳ ƭเɠε૨ร",
           "manager": "Steven North",
@@ -5485,7 +5477,7 @@
           "event_total": 45
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 145313,
           "team": "SARAH's Team",
           "manager": "SARAH DSOUZA",
@@ -5493,7 +5485,7 @@
           "event_total": 72
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 348142,
           "team": "Red Wedding",
           "manager": "L J",
@@ -5501,7 +5493,7 @@
           "event_total": 57
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 458391,
           "team": "Bowen Arrows",
           "manager": "Nick Hilton",
@@ -5509,7 +5501,7 @@
           "event_total": 57
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 648681,
           "team": "Løsningsforslaget",
           "manager": "Endre Berg Leiren",
@@ -5517,7 +5509,7 @@
           "event_total": 55
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 2546289,
           "team": "azo Dye's Red Hell",
           "manager": "wael hamdy",
@@ -5525,7 +5517,7 @@
           "event_total": 59
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 3721535,
           "team": "Fortunado",
           "manager": "Leandro Yuassa",
@@ -5533,7 +5525,7 @@
           "event_total": 47
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 4038888,
           "team": "Joao Pedro - 5iles",
           "manager": "Joshua Wee",
@@ -5541,7 +5533,7 @@
           "event_total": 53
         },
         {
-          "rank": 682,
+          "rank": 681,
           "entry": 5365629,
           "team": "Morgenstern",
           "manager": "Ain Sari",
@@ -5549,7 +5541,7 @@
           "event_total": 52
         },
         {
-          "rank": 693,
+          "rank": 692,
           "entry": 20099,
           "team": "Don’t panic",
           "manager": "Warren Taylor",
@@ -5557,7 +5549,7 @@
           "event_total": 58
         },
         {
-          "rank": 693,
+          "rank": 692,
           "entry": 326573,
           "team": "Cheshire Ranger",
           "manager": "Keith Wood",
@@ -5565,7 +5557,7 @@
           "event_total": 67
         },
         {
-          "rank": 693,
+          "rank": 692,
           "entry": 3979765,
           "team": "WJWW",
           "manager": "Abayomi Adams",
@@ -5573,7 +5565,7 @@
           "event_total": 66
         },
         {
-          "rank": 696,
+          "rank": 695,
           "entry": 31832,
           "team": "Nevermind",
           "manager": "Seamus Lyons",
@@ -5581,7 +5573,7 @@
           "event_total": 66
         },
         {
-          "rank": 697,
+          "rank": 696,
           "entry": 675569,
           "team": "EZFC",
           "manager": "Ezra Zietsma",
@@ -5589,7 +5581,7 @@
           "event_total": 56
         },
         {
-          "rank": 698,
+          "rank": 697,
           "entry": 1936225,
           "team": "Wirtz Case scenario",
           "manager": "Aarav Mahajan",
@@ -5597,7 +5589,7 @@
           "event_total": 41
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 389,
           "team": "Real English CF",
           "manager": "Adam English",
@@ -5605,7 +5597,7 @@
           "event_total": 56
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 26945,
           "team": "Bangjo Prapatan",
           "manager": "Fajar Nur Fatah",
@@ -5613,7 +5605,7 @@
           "event_total": 60
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 55735,
           "team": "Marston's Marvels",
           "manager": "Daniel Marston",
@@ -5621,7 +5613,7 @@
           "event_total": 80
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 342964,
           "team": "The Porters Arms FC",
           "manager": "Johnny Durant",
@@ -5629,7 +5621,7 @@
           "event_total": 52
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 3639694,
           "team": "ControlledChaos",
           "manager": "Elias Kveen",
@@ -5637,7 +5629,7 @@
           "event_total": 57
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 3840571,
           "team": "Stan Welbeck",
           "manager": "Nathan Henry",
@@ -5645,7 +5637,7 @@
           "event_total": 65
         },
         {
-          "rank": 699,
+          "rank": 698,
           "entry": 6889469,
           "team": "Test",
           "manager": "Akshay Melwani",
@@ -5653,7 +5645,7 @@
           "event_total": 50
         },
         {
-          "rank": 706,
+          "rank": 705,
           "entry": 33633,
           "team": "Six Heaven",
           "manager": "Jac Boulton",
@@ -5661,7 +5653,7 @@
           "event_total": 48
         },
         {
-          "rank": 706,
+          "rank": 705,
           "entry": 194736,
           "team": "Soucek Mate",
           "manager": "Ali Al Beedh",
@@ -5669,7 +5661,7 @@
           "event_total": 54
         },
         {
-          "rank": 706,
+          "rank": 705,
           "entry": 461949,
           "team": "The Mask of De Zerbi",
           "manager": "Quentin Cruse",
@@ -5677,7 +5669,7 @@
           "event_total": 55
         },
         {
-          "rank": 706,
+          "rank": 705,
           "entry": 4016598,
           "team": "Fc HD",
           "manager": "Habib Dernjani",
@@ -5685,7 +5677,7 @@
           "event_total": 63
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 81578,
           "team": "FC Iraola",
           "manager": "Shaun Patino",
@@ -5693,7 +5685,7 @@
           "event_total": 57
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 219910,
           "team": "ProfessorM FC",
           "manager": "M Morrell",
@@ -5701,7 +5693,7 @@
           "event_total": 68
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 425544,
           "team": "Yorkshire Tea-m",
           "manager": "Andy Walker",
@@ -5709,7 +5701,7 @@
           "event_total": 61
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 455793,
           "team": "keane as Mustard",
           "manager": "Aidan Dornan",
@@ -5717,7 +5709,7 @@
           "event_total": 41
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 554958,
           "team": "M.K.T",
           "manager": "Moa'ath Eisa",
@@ -5725,7 +5717,7 @@
           "event_total": 74
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 561423,
           "team": "Fridhem FF",
           "manager": "Niklas Herrmann",
@@ -5733,7 +5725,7 @@
           "event_total": 44
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 906725,
           "team": "Herts In The Toon",
           "manager": "Mark Eastwood",
@@ -5741,7 +5733,7 @@
           "event_total": 55
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 1329332,
           "team": "Isak Newton",
           "manager": "John Skoglund",
@@ -5749,7 +5741,7 @@
           "event_total": 48
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 2119201,
           "team": "Shaw And Order",
           "manager": "Anid Cerim",
@@ -5757,7 +5749,7 @@
           "event_total": 52
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 4402371,
           "team": "KopGun",
           "manager": "Chinmay Datar",
@@ -5765,7 +5757,7 @@
           "event_total": 39
         },
         {
-          "rank": 710,
+          "rank": 709,
           "entry": 5150128,
           "team": "raise the flagg",
           "manager": "Andry Lijaya",
@@ -5773,7 +5765,7 @@
           "event_total": 56
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 28919,
           "team": "Labarancy  Stars☆☆",
           "manager": "Adamu Sani Labaran",
@@ -5781,7 +5773,7 @@
           "event_total": 49
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 137030,
           "team": "Team Sumpen",
           "manager": "Samuel Myrén",
@@ -5789,7 +5781,7 @@
           "event_total": 56
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 156103,
           "team": "FC_Carousel",
           "manager": "Daniel Kushner",
@@ -5797,7 +5789,7 @@
           "event_total": 52
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 338204,
           "team": "BPS All Stars",
           "manager": "M McNeil",
@@ -5805,7 +5797,7 @@
           "event_total": 56
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 444785,
           "team": "Promise & Glory",
           "manager": "B StJ",
@@ -5813,7 +5805,7 @@
           "event_total": 57
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 509955,
           "team": "Jambo17",
           "manager": "Callum Croal",
@@ -5821,7 +5813,7 @@
           "event_total": 61
         },
         {
-          "rank": 721,
+          "rank": 720,
           "entry": 1339603,
           "team": "Montreal Albion",
           "manager": "David Williams",
@@ -5829,7 +5821,7 @@
           "event_total": 55
         },
         {
-          "rank": 728,
+          "rank": 727,
           "entry": 34253,
           "team": "The Big Tarkowski",
           "manager": "Kyle O'Shaughnessy",
@@ -5837,7 +5829,7 @@
           "event_total": 61
         },
         {
-          "rank": 728,
+          "rank": 727,
           "entry": 1454472,
           "team": "HeWoreTheNumber20",
           "manager": "Flash Gordon",
@@ -5845,7 +5837,7 @@
           "event_total": 59
         },
         {
-          "rank": 728,
+          "rank": 727,
           "entry": 3904703,
           "team": "Kamara Sutra⭐️⭐️",
           "manager": "Brett Dalton",
@@ -5853,7 +5845,7 @@
           "event_total": 66
         },
         {
-          "rank": 731,
+          "rank": 730,
           "entry": 779331,
           "team": "The Astronaut",
           "manager": "Avram Babovic",
@@ -5861,7 +5853,7 @@
           "event_total": 58
         },
         {
-          "rank": 731,
+          "rank": 730,
           "entry": 2853972,
           "team": "Adholokam FC",
           "manager": "Yadhu P",
@@ -5869,7 +5861,7 @@
           "event_total": 54
         },
         {
-          "rank": 733,
+          "rank": 732,
           "entry": 812830,
           "team": "weaitys wanderers",
           "manager": "Mark Weait",
@@ -5877,7 +5869,7 @@
           "event_total": 67
         },
         {
-          "rank": 734,
+          "rank": 733,
           "entry": 90690,
           "team": "Super Spurs",
           "manager": "James Stanton",
@@ -5885,7 +5877,7 @@
           "event_total": 54
         },
         {
-          "rank": 735,
+          "rank": 734,
           "entry": 970,
           "team": "Safari FC",
           "manager": "Radim Horák",
@@ -5893,7 +5885,7 @@
           "event_total": 52
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 35810,
           "team": "El Dopa",
           "manager": "Abdul-Raheem Rafiq",
@@ -5901,7 +5893,7 @@
           "event_total": 60
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 39958,
           "team": "Today I feel Guehi",
           "manager": "Sandeep Bhamber",
@@ -5909,7 +5901,7 @@
           "event_total": 48
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 80308,
           "team": "Fiachra's Team",
           "manager": "Fiachra Scallan",
@@ -5917,7 +5909,7 @@
           "event_total": 53
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 209934,
           "team": "Sol Bambaclart",
           "manager": "Dan Treadwell",
@@ -5925,7 +5917,7 @@
           "event_total": 70
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 303104,
           "team": "Chicago Sunroofs",
           "manager": "Stray Bullet",
@@ -5933,7 +5925,7 @@
           "event_total": 42
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 1241860,
           "team": "Deanamo Jammy",
           "manager": "Dean Fairbrother",
@@ -5941,7 +5933,7 @@
           "event_total": 50
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 1412869,
           "team": "Spursy Spursy Spursy",
           "manager": "Ramox Govindsamy",
@@ -5949,7 +5941,7 @@
           "event_total": 52
         },
         {
-          "rank": 736,
+          "rank": 735,
           "entry": 2443028,
           "team": "Juggernaut",
           "manager": "Ghalib Ahmed",
@@ -5957,7 +5949,7 @@
           "event_total": 54
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 13204,
           "team": "Morgan Donor",
           "manager": "Joakim Olsson",
@@ -5965,7 +5957,7 @@
           "event_total": 65
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 40553,
           "team": "xdd",
           "manager": "Szymon Janas",
@@ -5973,7 +5965,7 @@
           "event_total": 45
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 147425,
           "team": "Romano Chunior",
           "manager": "Tom Chu",
@@ -5981,7 +5973,7 @@
           "event_total": 70
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 325154,
           "team": "The Second String",
           "manager": "Garry Skinner",
@@ -5989,7 +5981,7 @@
           "event_total": 62
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 2170366,
           "team": "Smellsliketeamspirit",
           "manager": "Neil Page",
@@ -5997,7 +5989,7 @@
           "event_total": 53
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 3057825,
           "team": "Skamstøtet",
           "manager": "Martin Fauskanger Løberg",
@@ -6005,7 +5997,7 @@
           "event_total": 50
         },
         {
-          "rank": 744,
+          "rank": 743,
           "entry": 5618607,
           "team": "Unai Emery",
           "manager": "Katerina .",
@@ -6013,7 +6005,7 @@
           "event_total": 69
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 876,
           "team": "ALXHMISTHS",
           "manager": "Sotiris Giadinis",
@@ -6021,7 +6013,7 @@
           "event_total": 57
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 12725,
           "team": "The Tzolis Grail",
           "manager": "Sushanta Mondal",
@@ -6029,7 +6021,7 @@
           "event_total": 52
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 34472,
           "team": "Isaktly as Promise'd",
           "manager": "Nazif Sidique",
@@ -6037,7 +6029,7 @@
           "event_total": 38
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 187809,
           "team": "Going Great Guns",
           "manager": "J Whipp",
@@ -6045,7 +6037,7 @@
           "event_total": 50
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 233998,
           "team": "Adam's Team",
           "manager": "Adam Ray",
@@ -6053,7 +6045,7 @@
           "event_total": 59
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 237754,
           "team": "JP Morgan �",
           "manager": "Vivek Gore",
@@ -6061,7 +6053,7 @@
           "event_total": 48
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 695251,
           "team": "Turmoil & Telfoil",
           "manager": "Matt Hembree",
@@ -6069,7 +6061,7 @@
           "event_total": 57
         },
         {
-          "rank": 751,
+          "rank": 750,
           "entry": 1113035,
           "team": "Groundhoppers",
           "manager": "Jon Ayerdi",
@@ -6077,7 +6069,7 @@
           "event_total": 69
         },
         {
-          "rank": 759,
+          "rank": 758,
           "entry": 637112,
           "team": "FC Red Birch",
           "manager": "Audun Bjerk",
@@ -6085,7 +6077,7 @@
           "event_total": 59
         },
         {
-          "rank": 759,
+          "rank": 758,
           "entry": 6224537,
           "team": "Cherki Cheese",
           "manager": "Mihir B",
@@ -6093,7 +6085,7 @@
           "event_total": 50
         },
         {
-          "rank": 759,
+          "rank": 758,
           "entry": 6333681,
           "team": "Blackhawks FC",
           "manager": "Towhid Zaman",
@@ -6101,7 +6093,7 @@
           "event_total": 61
         },
         {
-          "rank": 762,
+          "rank": 761,
           "entry": 256858,
           "team": "KeaneThereDunneThat",
           "manager": "Anthony Laud",
@@ -6109,7 +6101,7 @@
           "event_total": 57
         },
         {
-          "rank": 763,
+          "rank": 762,
           "entry": 5474,
           "team": "Are you amad?",
           "manager": "Sultan Saeed",
@@ -6117,7 +6109,7 @@
           "event_total": 59
         },
         {
-          "rank": 763,
+          "rank": 762,
           "entry": 816939,
           "team": "Yehet United",
           "manager": "Sofie Björk",
@@ -6125,7 +6117,7 @@
           "event_total": 54
         },
         {
-          "rank": 763,
+          "rank": 762,
           "entry": 6143354,
           "team": "Pianch fc",
           "manager": "Edwin Maina",
@@ -6133,7 +6125,7 @@
           "event_total": 58
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 2421,
           "team": "Revlio Optimal",
           "manager": "Ahmed Shahin",
@@ -6141,7 +6133,7 @@
           "event_total": 52
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 51717,
           "team": "Maggie Wandered Off",
           "manager": "Lewis Elder",
@@ -6149,7 +6141,7 @@
           "event_total": 57
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 74858,
           "team": "Saka Spuds",
           "manager": "Cam MacFadyen",
@@ -6157,7 +6149,7 @@
           "event_total": 55
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 76546,
           "team": "mfswe",
           "manager": "Marcus Fahlén",
@@ -6165,7 +6157,7 @@
           "event_total": 60
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 163326,
           "team": "Ingrown Tonali",
           "manager": "Ryan O'Connor",
@@ -6173,7 +6165,7 @@
           "event_total": 48
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 216621,
           "team": "Ei oo mikään optimi",
           "manager": "Miika Hyvärinen",
@@ -6181,7 +6173,7 @@
           "event_total": 51
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 623648,
           "team": "Ayew having a laugh",
           "manager": "James McCann",
@@ -6189,7 +6181,7 @@
           "event_total": 52
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 1205042,
           "team": "Wahala don finish",
           "manager": "Israel Okolie",
@@ -6197,7 +6189,7 @@
           "event_total": 52
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 2566536,
           "team": "Hotel Calafiori",
           "manager": "Ali Ghomeshi",
@@ -6205,7 +6197,7 @@
           "event_total": 52
         },
         {
-          "rank": 766,
+          "rank": 765,
           "entry": 3451474,
           "team": "Ben's FPL Team",
           "manager": "Ben Alderton",
@@ -6213,7 +6205,7 @@
           "event_total": 59
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 17830,
           "team": "Wirtzwurst & Mustard",
           "manager": "john maszon",
@@ -6221,7 +6213,7 @@
           "event_total": 53
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 154167,
           "team": "Athletic Waldaz FC",
           "manager": "Walter Randazzo",
@@ -6229,7 +6221,7 @@
           "event_total": 55
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 292910,
           "team": "Liverpunks",
           "manager": "Jonathan Repta",
@@ -6237,7 +6229,7 @@
           "event_total": 61
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 783097,
           "team": "Green O’ The South",
           "manager": "Andrew Green",
@@ -6245,7 +6237,7 @@
           "event_total": 67
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 857514,
           "team": "handstandpapi",
           "manager": "Ollie Russell",
@@ -6253,7 +6245,7 @@
           "event_total": 54
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 1386772,
           "team": "Sam Town FC",
           "manager": "Ian Pembroke",
@@ -6261,7 +6253,7 @@
           "event_total": 45
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 1774476,
           "team": "MohTej",
           "manager": "Mohit Patil",
@@ -6269,7 +6261,7 @@
           "event_total": 60
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 1859909,
           "team": "TMstone6",
           "manager": "Timo Mustonen",
@@ -6277,7 +6269,7 @@
           "event_total": 47
         },
         {
-          "rank": 776,
+          "rank": 775,
           "entry": 5041657,
           "team": "Hodgechester United",
           "manager": "Elliott Hodgeon",
@@ -6285,7 +6277,7 @@
           "event_total": 79
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 179024,
           "team": "AIAAG FC",
           "manager": "Phil Donnell",
@@ -6293,7 +6285,7 @@
           "event_total": 63
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 317069,
           "team": "Bluemoon FC",
           "manager": "Christopher Thompson",
@@ -6301,7 +6293,7 @@
           "event_total": 53
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 412212,
           "team": "Bricks before Chicks",
           "manager": "Neil Soper",
@@ -6309,7 +6301,7 @@
           "event_total": 61
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 1304714,
           "team": "Slangen",
           "manager": "Filip Lang",
@@ -6317,7 +6309,7 @@
           "event_total": 57
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 1708099,
           "team": "Crumposzlai",
           "manager": "John Crumpler",
@@ -6325,7 +6317,7 @@
           "event_total": 53
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 1712030,
           "team": "Foregone Conclusion",
           "manager": "Scott Weedon",
@@ -6333,7 +6325,7 @@
           "event_total": 72
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 1868535,
           "team": "ManchesterIsRed",
           "manager": "david björkdahl",
@@ -6341,7 +6333,7 @@
           "event_total": 57
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 3154442,
           "team": "The Hoops of Hazard",
           "manager": "Simon Hinton",
@@ -6349,7 +6341,7 @@
           "event_total": 66
         },
         {
-          "rank": 785,
+          "rank": 784,
           "entry": 5786574,
           "team": "Andoni know it!",
           "manager": "Neil Hircombe",
@@ -6357,7 +6349,7 @@
           "event_total": 55
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 5451,
           "team": "Endgame XI",
           "manager": "Marcus Aurelius",
@@ -6365,7 +6357,7 @@
           "event_total": 62
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 22763,
           "team": "CelticEagles",
           "manager": "Thomas Docherty",
@@ -6373,7 +6365,7 @@
           "event_total": 49
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 51467,
           "team": "Glazinen",
           "manager": "Michael Glaze-Santonen",
@@ -6381,7 +6373,7 @@
           "event_total": 74
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 416998,
           "team": "Sí señor",
           "manager": "Oleg Smolerov",
@@ -6389,7 +6381,7 @@
           "event_total": 50
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 586268,
           "team": "Pet Shop Goals",
           "manager": "Michal Dvořák",
@@ -6397,7 +6389,7 @@
           "event_total": 55
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 599571,
           "team": "Borchers Fc",
           "manager": "Geir Borch",
@@ -6405,7 +6397,7 @@
           "event_total": 53
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 625633,
           "team": "Dazza’s Heroes",
           "manager": "Darren Whalen",
@@ -6413,7 +6405,7 @@
           "event_total": 55
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 628775,
           "team": "Haalands vaskebjørn",
           "manager": "André Heldal",
@@ -6421,7 +6413,7 @@
           "event_total": 50
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 747219,
           "team": "Tacos FC",
           "manager": "Alan Cortez",
@@ -6429,7 +6421,7 @@
           "event_total": 59
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 1372263,
           "team": "RAJA CLUB ATHLETIC",
           "manager": "BADR LAOUFI",
@@ -6437,7 +6429,7 @@
           "event_total": 49
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 1743014,
           "team": "We are Sparta FC",
           "manager": "Alistair Bohm",
@@ -6445,7 +6437,7 @@
           "event_total": 50
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 2044631,
           "team": "Noctis",
           "manager": "Yousif Gamal",
@@ -6453,7 +6445,7 @@
           "event_total": 53
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 3891441,
           "team": "Øystein's Team",
           "manager": "Øystein Bruflot",
@@ -6461,7 +6453,7 @@
           "event_total": 62
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 3969742,
           "team": "Cashew Markers",
           "manager": "Ankit Kate",
@@ -6469,7 +6461,7 @@
           "event_total": 62
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 4971977,
           "team": "Brane's Team",
           "manager": "Brane Abadzic",
@@ -6477,7 +6469,7 @@
           "event_total": 54
         },
         {
-          "rank": 794,
+          "rank": 793,
           "entry": 7406407,
           "team": "Gemz F.C.",
           "manager": "Cyrus Gemz",
@@ -6485,7 +6477,7 @@
           "event_total": 62
         },
         {
-          "rank": 810,
+          "rank": 809,
           "entry": 128704,
           "team": "Lacroix sons",
           "manager": "Mārtiņš Zvaigzne",
@@ -6493,7 +6485,7 @@
           "event_total": 58
         },
         {
-          "rank": 810,
+          "rank": 809,
           "entry": 2145589,
           "team": "Sky Blue Army",
           "manager": "Stephen Harris",
@@ -6501,7 +6493,7 @@
           "event_total": 57
         },
         {
-          "rank": 812,
+          "rank": 811,
           "entry": 192002,
           "team": "Bottom Dog",
           "manager": "Jon Rogers",
@@ -6509,7 +6501,7 @@
           "event_total": 51
         },
         {
-          "rank": 813,
+          "rank": 812,
           "entry": 8149610,
           "team": "Raketirji",
           "manager": "Mark Prezelj",
@@ -6517,7 +6509,7 @@
           "event_total": 40
         },
         {
-          "rank": 814,
+          "rank": 813,
           "entry": 964105,
           "team": "slamdunk",
           "manager": "Niles Burchett",
@@ -6525,7 +6517,7 @@
           "event_total": 64
         },
         {
-          "rank": 815,
+          "rank": 814,
           "entry": 141471,
           "team": "Jonesy XI",
           "manager": "Ellis Jones",
@@ -6533,7 +6525,7 @@
           "event_total": 59
         },
         {
-          "rank": 815,
+          "rank": 814,
           "entry": 1822159,
           "team": "Howe's My Putting?",
           "manager": "James Porritt",
@@ -6541,7 +6533,7 @@
           "event_total": 56
         },
         {
-          "rank": 815,
+          "rank": 814,
           "entry": 2621209,
           "team": "WinninThePoo",
           "manager": "D Lukic",
@@ -6549,7 +6541,7 @@
           "event_total": 58
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 23124,
           "team": "Jillville",
           "manager": "Jill Hardacre",
@@ -6557,7 +6549,7 @@
           "event_total": 55
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 84747,
           "team": "Mainoo Favourite",
           "manager": "Iwan Atherton",
@@ -6565,7 +6557,7 @@
           "event_total": 51
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 196329,
           "team": "Eze Lover",
           "manager": "James Follis",
@@ -6573,7 +6565,7 @@
           "event_total": 41
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 223719,
           "team": "Restart",
           "manager": "Sasank Channapragada",
@@ -6581,7 +6573,7 @@
           "event_total": 54
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 559060,
           "team": "Bananchester United",
           "manager": "Harald Faeste",
@@ -6589,7 +6581,7 @@
           "event_total": 57
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 690108,
           "team": "Safa",
           "manager": "Rowan Varkevisser",
@@ -6597,7 +6589,7 @@
           "event_total": 51
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 2547126,
           "team": "BDub's Ballers",
           "manager": "Brady Wright",
@@ -6605,7 +6597,7 @@
           "event_total": 68
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 2652769,
           "team": "Haaland’s Rowers",
           "manager": "Mladen Kratovic",
@@ -6613,7 +6605,7 @@
           "event_total": 61
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 2794087,
           "team": "Barry Babes",
           "manager": "Nathan Phillips",
@@ -6621,7 +6613,7 @@
           "event_total": 42
         },
         {
-          "rank": 818,
+          "rank": 817,
           "entry": 6238092,
           "team": "Neville Wears Prada",
           "manager": "Rhys Bowen",
@@ -6629,7 +6621,7 @@
           "event_total": 78
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 2838,
           "team": "Mosalah Synergy",
           "manager": "Yash Dogra",
@@ -6637,7 +6629,7 @@
           "event_total": 64
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 43368,
           "team": "ElectriCity United",
           "manager": "Henrik Elstad",
@@ -6645,7 +6637,7 @@
           "event_total": 56
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 134334,
           "team": "Andrea's XI",
           "manager": "Andrea D'Souza",
@@ -6653,7 +6645,7 @@
           "event_total": 55
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 785295,
           "team": "The Arteta of War",
           "manager": "James McPherson",
@@ -6661,7 +6653,7 @@
           "event_total": 57
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 812967,
           "team": "Gvardiola",
           "manager": "David Temelkov",
@@ -6669,7 +6661,7 @@
           "event_total": 55
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 977390,
           "team": "Ultramar 11",
           "manager": "Pranav P",
@@ -6677,7 +6669,7 @@
           "event_total": 57
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 1192485,
           "team": "Mjøsa IBK",
           "manager": "Knut Madslien Bjørke",
@@ -6685,7 +6677,7 @@
           "event_total": 56
         },
         {
-          "rank": 828,
+          "rank": 827,
           "entry": 5732866,
           "team": "Curtin FC",
           "manager": "Fionn Curtin",
@@ -6693,7 +6685,7 @@
           "event_total": 64
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 16596,
           "team": "Lublin Hotspur",
           "manager": "Sim Pix",
@@ -6701,7 +6693,7 @@
           "event_total": 58
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 118717,
           "team": "Janners",
           "manager": "Paul Every",
@@ -6709,7 +6701,7 @@
           "event_total": 54
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 2812252,
           "team": "D10S EL PELUSA",
           "manager": "Suki Singh",
@@ -6717,7 +6709,7 @@
           "event_total": 65
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 3337220,
           "team": "Shrek FC",
           "manager": "The Green Devil",
@@ -6725,7 +6717,7 @@
           "event_total": 72
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 5228681,
           "team": "Fergie's Dream",
           "manager": "Chu Igwe",
@@ -6733,7 +6725,7 @@
           "event_total": 45
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 5326906,
           "team": "Phin United",
           "manager": "Donald Phin",
@@ -6741,7 +6733,7 @@
           "event_total": 71
         },
         {
-          "rank": 836,
+          "rank": 835,
           "entry": 8309962,
           "team": "Copilot",
           "manager": "Paudie White",
@@ -6749,7 +6741,7 @@
           "event_total": 70
         },
         {
-          "rank": 843,
+          "rank": 842,
           "entry": 19469,
           "team": "⚡ThunderBeast⚡",
           "manager": "Pavle Aleksandrić",
@@ -6757,7 +6749,7 @@
           "event_total": 58
         },
         {
-          "rank": 843,
+          "rank": 842,
           "entry": 89677,
           "team": "Gunners n' Roses",
           "manager": "Ville Tuominen",
@@ -6765,7 +6757,7 @@
           "event_total": 46
         },
         {
-          "rank": 843,
+          "rank": 842,
           "entry": 234919,
           "team": "Team P3",
           "manager": "Fredrik Petré",
@@ -6773,7 +6765,7 @@
           "event_total": 50
         },
         {
-          "rank": 843,
+          "rank": 842,
           "entry": 6244671,
           "team": "Bulgarian Lions FC",
           "manager": "Daniel Kiprov",
@@ -6781,7 +6773,7 @@
           "event_total": 38
         },
         {
-          "rank": 847,
+          "rank": 846,
           "entry": 146996,
           "team": "Babyshambles",
           "manager": "Maksym Malinovskyi",
@@ -6789,7 +6781,7 @@
           "event_total": 54
         },
         {
-          "rank": 847,
+          "rank": 846,
           "entry": 1696925,
           "team": "Devils United",
           "manager": "Mohamad Abou Salem",
@@ -6797,7 +6789,7 @@
           "event_total": 58
         },
         {
-          "rank": 849,
+          "rank": 848,
           "entry": 4666,
           "team": "Bend It Like Bennett",
           "manager": "Dan Bennett",
@@ -6805,7 +6797,7 @@
           "event_total": 58
         },
         {
-          "rank": 849,
+          "rank": 848,
           "entry": 508949,
           "team": "The Usual Suspects",
           "manager": "Paul Jones",
@@ -6813,7 +6805,7 @@
           "event_total": 69
         },
         {
-          "rank": 851,
+          "rank": 850,
           "entry": 180038,
           "team": "Surgical Attack",
           "manager": "Astik Gupta",
@@ -6821,7 +6813,7 @@
           "event_total": 61
         },
         {
-          "rank": 851,
+          "rank": 850,
           "entry": 387019,
           "team": "Fabian's Team",
           "manager": "Fabian Grant",
@@ -6829,7 +6821,7 @@
           "event_total": 54
         },
         {
-          "rank": 851,
+          "rank": 850,
           "entry": 857365,
           "team": "Grannbarnen",
           "manager": "Filip Bengtsson",
@@ -6837,7 +6829,7 @@
           "event_total": 49
         },
         {
-          "rank": 851,
+          "rank": 850,
           "entry": 1586391,
           "team": "Andoni have a clue",
           "manager": "Lewis Harrison",
@@ -6845,7 +6837,7 @@
           "event_total": 66
         },
         {
-          "rank": 851,
+          "rank": 850,
           "entry": 5906208,
           "team": "Big Bonito Fish",
           "manager": "Mark Godfrey",
@@ -6853,7 +6845,7 @@
           "event_total": 52
         },
         {
-          "rank": 856,
+          "rank": 855,
           "entry": 13881,
           "team": "Arxontas",
           "manager": "Elias Archontides",
@@ -6861,7 +6853,7 @@
           "event_total": 74
         },
         {
-          "rank": 856,
+          "rank": 855,
           "entry": 19062,
           "team": "Yaomi",
           "manager": "Mark Mansfield",
@@ -6869,7 +6861,7 @@
           "event_total": 54
         },
         {
-          "rank": 856,
+          "rank": 855,
           "entry": 461285,
           "team": "Common Senesi",
           "manager": "Josh O'Rourke",
@@ -6877,7 +6869,7 @@
           "event_total": 58
         },
         {
-          "rank": 856,
+          "rank": 855,
           "entry": 1244230,
           "team": "Mean Machine",
           "manager": "Devashish Srivastava",
@@ -6885,7 +6877,7 @@
           "event_total": 46
         },
         {
-          "rank": 856,
+          "rank": 855,
           "entry": 3392333,
           "team": "Sunderland",
           "manager": "Elio Fernandes",
@@ -6893,7 +6885,7 @@
           "event_total": 47
         },
         {
-          "rank": 856,
+          "rank": 855,
           "entry": 4757261,
           "team": "LokerJoker",
           "manager": "Chor Loke",
@@ -6901,7 +6893,7 @@
           "event_total": 60
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 3833,
           "team": "Margot Brobbey",
           "manager": "Aidan O'Boyle",
@@ -6909,7 +6901,7 @@
           "event_total": 66
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 13143,
           "team": "Wirtz Case Scenario",
           "manager": "Angus White",
@@ -6917,7 +6909,7 @@
           "event_total": 66
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 16745,
           "team": "Quantum of Tzolis",
           "manager": "Rob Haul",
@@ -6925,7 +6917,7 @@
           "event_total": 42
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 29583,
           "team": "HegartyNarey.",
           "manager": "Mike Smith",
@@ -6933,7 +6925,7 @@
           "event_total": 62
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 30700,
           "team": "Tricky FC",
           "manager": "Tristan Gruter",
@@ -6941,7 +6933,7 @@
           "event_total": 57
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 217751,
           "team": "GiveHimABall",
           "manager": "Tim Metcalfe",
@@ -6949,7 +6941,7 @@
           "event_total": 59
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 515366,
           "team": "Boss FC",
           "manager": "Ahmed Elbossati",
@@ -6957,7 +6949,7 @@
           "event_total": 64
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 688864,
           "team": "Real Mosrid",
           "manager": "Xabi Alonmos",
@@ -6965,7 +6957,7 @@
           "event_total": 53
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 782531,
           "team": "djedjedjedemptiom",
           "manager": "Stanley Woodhouse",
@@ -6973,7 +6965,7 @@
           "event_total": 62
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 1186192,
           "team": "Spursy",
           "manager": "tapani kärkkäinen",
@@ -6981,7 +6973,7 @@
           "event_total": 69
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 1665326,
           "team": "Andoni Heavy Metal",
           "manager": "Jorge Sánchez Mendoza",
@@ -6989,7 +6981,7 @@
           "event_total": 61
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 2024213,
           "team": "Big Shaq",
           "manager": "Tom Li",
@@ -6997,7 +6989,7 @@
           "event_total": 51
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 2041419,
           "team": "‘Insert pun here’ FC",
           "manager": "Jon Corke",
@@ -7005,7 +6997,7 @@
           "event_total": 63
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 2077650,
           "team": "Sparta Farndon FC",
           "manager": "Oscar Welsh",
@@ -7013,7 +7005,7 @@
           "event_total": 53
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 2955650,
           "team": "Wilton Wanderers",
           "manager": "Martin Dryon",
@@ -7021,7 +7013,7 @@
           "event_total": 69
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 5686329,
           "team": "Not Too Xabi",
           "manager": "David Smith",
@@ -7029,7 +7021,7 @@
           "event_total": 54
         },
         {
-          "rank": 862,
+          "rank": 861,
           "entry": 6579313,
           "team": "Gibber’s Galacticos",
           "manager": "Sam Gribben",
@@ -7037,7 +7029,7 @@
           "event_total": 51
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 379,
           "team": "Toasted Ekitikakes",
           "manager": "Colin B",
@@ -7045,7 +7037,7 @@
           "event_total": 51
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 12363,
           "team": "Peter Green FC",
           "manager": "Petar Zelenika",
@@ -7053,7 +7045,7 @@
           "event_total": 49
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 46587,
           "team": "Dont Stop BeLeFeeing",
           "manager": "Andreas Andrikopoulos",
@@ -7061,7 +7053,7 @@
           "event_total": 57
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 76867,
           "team": "Aburi",
           "manager": "Nicolas Cher",
@@ -7069,7 +7061,7 @@
           "event_total": 71
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 301840,
           "team": "Rice and Shine",
           "manager": "Steve Darbin",
@@ -7077,7 +7069,7 @@
           "event_total": 53
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 416026,
           "team": "luis",
           "manager": "glenn loite",
@@ -7085,7 +7077,7 @@
           "event_total": 68
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 420897,
           "team": "MAYBEES",
           "manager": "Jacqueline Betts",
@@ -7093,7 +7085,7 @@
           "event_total": 52
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 504828,
           "team": "Bob's Team",
           "manager": "Bob Gang",
@@ -7101,7 +7093,7 @@
           "event_total": 55
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 920020,
           "team": "Lurpak the bus",
           "manager": "Callum Butterworth",
@@ -7109,7 +7101,7 @@
           "event_total": 52
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 1269573,
           "team": "Hököpinge 2030",
           "manager": "Paul Halpin",
@@ -7117,7 +7109,7 @@
           "event_total": 60
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 3231321,
           "team": "Toufik Elkik",
           "manager": "Toufik Elkik",
@@ -7125,7 +7117,7 @@
           "event_total": 66
         },
         {
-          "rank": 879,
+          "rank": 878,
           "entry": 6110450,
           "team": "Diamante United",
           "manager": "Ricardo Amorim",
@@ -7133,7 +7125,7 @@
           "event_total": 72
         },
         {
-          "rank": 891,
+          "rank": 890,
           "entry": 53223,
           "team": "Bayern Sell",
           "manager": "Tim Oldfield",
@@ -7141,7 +7133,7 @@
           "event_total": 55
         },
         {
-          "rank": 891,
+          "rank": 890,
           "entry": 442052,
           "team": "Playing for Jota Y2",
           "manager": "Samuel Lawal",
@@ -7149,7 +7141,7 @@
           "event_total": 57
         },
         {
-          "rank": 891,
+          "rank": 890,
           "entry": 5795531,
           "team": "Noja United",
           "manager": "Boris Divjak",
@@ -7157,7 +7149,7 @@
           "event_total": 64
         },
         {
-          "rank": 894,
+          "rank": 893,
           "entry": 225753,
           "team": "Tickle Me Olmo",
           "manager": "Matt Bilton",
@@ -7165,7 +7157,7 @@
           "event_total": 51
         },
         {
-          "rank": 894,
+          "rank": 893,
           "entry": 1911949,
           "team": "Motorsaga",
           "manager": "Joakim Ludvigsen",
@@ -7173,7 +7165,7 @@
           "event_total": 52
         },
         {
-          "rank": 896,
+          "rank": 895,
           "entry": 959,
           "team": "Redexplosion FC",
           "manager": "Marc Nunes",
@@ -7181,7 +7173,7 @@
           "event_total": 56
         },
         {
-          "rank": 896,
+          "rank": 895,
           "entry": 2379,
           "team": "Busato C.F.",
           "manager": "Fabian Buser",
@@ -7189,7 +7181,7 @@
           "event_total": 58
         },
         {
-          "rank": 896,
+          "rank": 895,
           "entry": 157494,
           "team": "#tommymaika",
           "manager": "Stoimen Gramatikov",
@@ -7197,7 +7189,7 @@
           "event_total": 54
         },
         {
-          "rank": 896,
+          "rank": 895,
           "entry": 193152,
           "team": "Shaw Me The Money",
           "manager": "Ravi Popat",
@@ -7205,7 +7197,7 @@
           "event_total": 55
         },
         {
-          "rank": 896,
+          "rank": 895,
           "entry": 5477071,
           "team": "Pathetico Madrid",
           "manager": "Simon Petrik",
@@ -7213,7 +7205,7 @@
           "event_total": 56
         },
         {
-          "rank": 901,
+          "rank": 900,
           "entry": 127765,
           "team": "Kvaratskellya",
           "manager": "Aaron Skelly",
@@ -7221,7 +7213,7 @@
           "event_total": 40
         },
         {
-          "rank": 901,
+          "rank": 900,
           "entry": 166532,
           "team": "666haalaad666",
           "manager": "Yong kiat Lee",
@@ -7229,7 +7221,7 @@
           "event_total": 57
         },
         {
-          "rank": 901,
+          "rank": 900,
           "entry": 256096,
           "team": "Micks Picks",
           "manager": "Michael Weeks",
@@ -7237,7 +7229,7 @@
           "event_total": 53
         },
         {
-          "rank": 901,
+          "rank": 900,
           "entry": 2988052,
           "team": "Endō the Line",
           "manager": "Matija Roginic",
@@ -7245,7 +7237,7 @@
           "event_total": 51
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 4702,
           "team": "donkeys that hurt",
           "manager": "Andre Martins",
@@ -7253,7 +7245,7 @@
           "event_total": 54
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 15597,
           "team": "Viguels",
           "manager": "Tiago Ferreira",
@@ -7261,7 +7253,7 @@
           "event_total": 64
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 49252,
           "team": "Shaolin Soccer",
           "manager": "Robin Hirori",
@@ -7269,7 +7261,7 @@
           "event_total": 57
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 108835,
           "team": "Bamboozle FC",
           "manager": "David Robertson",
@@ -7277,7 +7269,7 @@
           "event_total": 36
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 120231,
           "team": "Flavourful Fusion",
           "manager": "Thomas Hudson",
@@ -7285,7 +7277,7 @@
           "event_total": 62
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 181833,
           "team": "JessePinkman",
           "manager": "Sinisa Jovic",
@@ -7293,7 +7285,7 @@
           "event_total": 67
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 255333,
           "team": "Pele Galaxy",
           "manager": "Simon Beadle",
@@ -7301,7 +7293,7 @@
           "event_total": 46
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 565664,
           "team": "Fantasia",
           "manager": "Emil Thylin",
@@ -7309,7 +7301,7 @@
           "event_total": 46
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 2075877,
           "team": "Club Biscuit",
           "manager": "Pontus Eccleswing",
@@ -7317,7 +7309,7 @@
           "event_total": 45
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 2172282,
           "team": "goal_diggers",
           "manager": "Shourya Malik",
@@ -7325,7 +7317,7 @@
           "event_total": 61
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 3957522,
           "team": "Null by GoalMouth",
           "manager": "Matt Gascoyne",
@@ -7333,7 +7325,7 @@
           "event_total": 59
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 5494627,
           "team": "skippydeedoo",
           "manager": "c chan",
@@ -7341,7 +7333,7 @@
           "event_total": 56
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 5855937,
           "team": "Sadio Sané",
           "manager": "Owen Brownston",
@@ -7349,7 +7341,7 @@
           "event_total": 50
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 6047520,
           "team": "Uruguayan Vampires",
           "manager": "Raveesh Sahni",
@@ -7357,7 +7349,7 @@
           "event_total": 45
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 7072050,
           "team": "Hippolish girl",
           "manager": "Hippolyte Meersseman",
@@ -7365,7 +7357,7 @@
           "event_total": 58
         },
         {
-          "rank": 905,
+          "rank": 904,
           "entry": 8345462,
           "team": "Bruno Dos Tres!!!",
           "manager": "Talal Chowdhury",
@@ -7373,7 +7365,7 @@
           "event_total": 58
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 6691,
           "team": "Full Metal Jacquet",
           "manager": "James Lau",
@@ -7381,7 +7373,7 @@
           "event_total": 67
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 9569,
           "team": "Allensgers ⭐️",
           "manager": "David Allen",
@@ -7389,7 +7381,7 @@
           "event_total": 58
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 18294,
           "team": "Teja's Team",
           "manager": "Teja Adavi",
@@ -7397,7 +7389,7 @@
           "event_total": 50
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 51548,
           "team": "Conor’s XI",
           "manager": "Conor Buckley",
@@ -7405,7 +7397,7 @@
           "event_total": 48
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 94802,
           "team": "morning timber",
           "manager": "Kirti Penandes",
@@ -7413,7 +7405,7 @@
           "event_total": 58
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 96519,
           "team": "Mohammed's Team",
           "manager": "Mohammed Najdat",
@@ -7421,7 +7413,7 @@
           "event_total": 57
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 138273,
           "team": "Calafiornication",
           "manager": "John Davidson",
@@ -7429,7 +7421,7 @@
           "event_total": 70
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 220214,
           "team": "Chelsea91",
           "manager": "Partthiban Ramalingam",
@@ -7437,7 +7429,7 @@
           "event_total": 62
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 392507,
           "team": "Cossington Olympic",
           "manager": "Matt Rowlatt",
@@ -7445,7 +7437,7 @@
           "event_total": 63
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 589622,
           "team": "Reds on Fire",
           "manager": "wayne hosking",
@@ -7453,7 +7445,7 @@
           "event_total": 64
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 600039,
           "team": "Burning Embers",
           "manager": "Matt Birch",
@@ -7461,7 +7453,7 @@
           "event_total": 45
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 1196160,
           "team": "you got no fans",
           "manager": "David Booth",
@@ -7469,7 +7461,7 @@
           "event_total": 53
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 1573047,
           "team": "Livin' saliba loca",
           "manager": "Michael Wildbore",
@@ -7477,7 +7469,7 @@
           "event_total": 46
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 1699233,
           "team": "Jimmy Mack Attack",
           "manager": "D Hunter",
@@ -7485,7 +7477,7 @@
           "event_total": 56
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 1721665,
           "team": "The Kopites",
           "manager": "Joni Pasanen",
@@ -7493,7 +7485,7 @@
           "event_total": 64
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 5632330,
           "team": "monSTAR jp",
           "manager": "JoePascal okoh",
@@ -7501,7 +7493,7 @@
           "event_total": 48
         },
         {
-          "rank": 921,
+          "rank": 920,
           "entry": 5852558,
           "team": "Relógio Suíço",
           "manager": "André Oliveira",
@@ -7509,7 +7501,7 @@
           "event_total": 52
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 25690,
           "team": "The Mainoo Event",
           "manager": "Chetan Singh",
@@ -7517,7 +7509,7 @@
           "event_total": 70
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 56610,
           "team": "Traction Engine",
           "manager": "Ted .",
@@ -7525,7 +7517,7 @@
           "event_total": 56
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 100026,
           "team": "Lucas Layabouts",
           "manager": "Richard Lucas",
@@ -7533,7 +7525,7 @@
           "event_total": 42
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 177217,
           "team": "P45 Pending",
           "manager": "Mike Levesque",
@@ -7541,7 +7533,7 @@
           "event_total": 61
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 211210,
           "team": "takethatjs",
           "manager": "JS Teh",
@@ -7549,7 +7541,7 @@
           "event_total": 57
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 379065,
           "team": "Baines on Toast",
           "manager": "Gabriel Baker",
@@ -7557,7 +7549,7 @@
           "event_total": 56
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 781964,
           "team": "Lil Uzi Wirtz",
           "manager": "Zul Shdkn",
@@ -7565,7 +7557,7 @@
           "event_total": 63
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 791962,
           "team": "El Räägo",
           "manager": "Simon Nilsson",
@@ -7573,7 +7565,7 @@
           "event_total": 75
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 1331868,
           "team": "Sesko Clubcard",
           "manager": "Max Rooney",
@@ -7581,7 +7573,7 @@
           "event_total": 69
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 4290066,
           "team": "Greed is Good",
           "manager": "Dicky Rangga Putra",
@@ -7589,7 +7581,7 @@
           "event_total": 65
         },
         {
-          "rank": 938,
+          "rank": 937,
           "entry": 5193216,
           "team": "Fpl@John",
           "manager": "john samy",
@@ -7597,7 +7589,7 @@
           "event_total": 62
         },
         {
-          "rank": 949,
+          "rank": 948,
           "entry": 6780822,
           "team": "There's Rice (H)",
           "manager": "Michael Juma",
@@ -7605,7 +7597,7 @@
           "event_total": 59
         },
         {
-          "rank": 950,
+          "rank": 949,
           "entry": 107099,
           "team": "Motley Barnets",
           "manager": "Chris Bateman",
@@ -7613,7 +7605,7 @@
           "event_total": 54
         },
         {
-          "rank": 951,
+          "rank": 950,
           "entry": 487429,
           "team": "FCTT",
           "manager": "Tobias T",
@@ -7621,7 +7613,7 @@
           "event_total": 60
         },
         {
-          "rank": 951,
+          "rank": 950,
           "entry": 2967550,
           "team": "LOADING FC*",
           "manager": "Ruben Borralho",
@@ -7629,7 +7621,7 @@
           "event_total": 61
         },
         {
-          "rank": 951,
+          "rank": 950,
           "entry": 4394239,
           "team": "Ethanpopunt",
           "manager": "Steve O'Neill",
@@ -7637,7 +7629,7 @@
           "event_total": 62
         },
         {
-          "rank": 951,
+          "rank": 950,
           "entry": 5218958,
           "team": "Forever Bowen Bubble",
           "manager": "Joe prince",
@@ -7645,7 +7637,7 @@
           "event_total": 41
         },
         {
-          "rank": 955,
+          "rank": 954,
           "entry": 24436,
           "team": "The Cheating XII",
           "manager": "Dan Simpson",
@@ -7653,7 +7645,7 @@
           "event_total": 49
         },
         {
-          "rank": 955,
+          "rank": 954,
           "entry": 2444865,
           "team": "Bednarek on Fire",
           "manager": "James Bloomer",
@@ -7661,7 +7653,7 @@
           "event_total": 62
         },
         {
-          "rank": 955,
+          "rank": 954,
           "entry": 3129338,
           "team": "Lads on Toure",
           "manager": "Peter Chambers",
@@ -7669,7 +7661,7 @@
           "event_total": 64
         },
         {
-          "rank": 955,
+          "rank": 954,
           "entry": 8153786,
           "team": "hello generals",
           "manager": "Rob Allen",
@@ -7677,7 +7669,7 @@
           "event_total": 63
         },
         {
-          "rank": 955,
+          "rank": 954,
           "entry": 8521058,
           "team": "Therninator",
           "manager": "William Lindquist",
@@ -7685,7 +7677,7 @@
           "event_total": 59
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 3088,
           "team": "Power Rangers FC",
           "manager": "Ian Emamalie",
@@ -7693,7 +7685,7 @@
           "event_total": 53
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 359045,
           "team": "Pep Go Dismal",
           "manager": "Tim Shannon",
@@ -7701,7 +7693,7 @@
           "event_total": 54
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 391652,
           "team": "MenOn a Mission",
           "manager": "Vyshnav Menon",
@@ -7709,7 +7701,7 @@
           "event_total": 56
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 407784,
           "team": "Doom raiders",
           "manager": "Lorne Giles",
@@ -7717,7 +7709,7 @@
           "event_total": 58
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 1809613,
           "team": "Quantum of Tzoli",
           "manager": "Louis Ball",
@@ -7725,7 +7717,7 @@
           "event_total": 58
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 2354132,
           "team": "Budak Ipoh UTFC",
           "manager": "Naquib Khalib",
@@ -7733,7 +7725,7 @@
           "event_total": 45
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 3020109,
           "team": "Xabi go lucky!",
           "manager": "Ashish Kollamparambil",
@@ -7741,7 +7733,7 @@
           "event_total": 51
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 4681150,
           "team": "Arsenalmartyr",
           "manager": "Kariuki Ndungu",
@@ -7749,7 +7741,7 @@
           "event_total": 62
         },
         {
-          "rank": 960,
+          "rank": 959,
           "entry": 6009506,
           "team": "Efendi Pandev",
           "manager": "Hristijan Bakuleski",
@@ -7757,7 +7749,7 @@
           "event_total": 53
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 6931,
           "team": "Harris Saint-Germain",
           "manager": "Ben Harris",
@@ -7765,7 +7757,7 @@
           "event_total": 55
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 14222,
           "team": "Had One Tchouameni",
           "manager": "Adam Hollinger",
@@ -7773,7 +7765,7 @@
           "event_total": 55
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 29107,
           "team": "Riley Biegs",
           "manager": "Alan Biegelman",
@@ -7781,7 +7773,7 @@
           "event_total": 58
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 83588,
           "team": "FC Saint Sauveur",
           "manager": "Éric Leroux",
@@ -7789,7 +7781,7 @@
           "event_total": 63
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 105958,
           "team": "Lola's Theme",
           "manager": "James Ingram",
@@ -7797,7 +7789,7 @@
           "event_total": 42
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 159855,
           "team": "PUTNEY BRIDGE",
           "manager": "Nicholas Boycott",
@@ -7805,7 +7797,7 @@
           "event_total": 74
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 307296,
           "team": "Bamsebukt XI",
           "manager": "Øyvind Bjørnevik",
@@ -7813,7 +7805,7 @@
           "event_total": 58
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 481537,
           "team": "Norbert’s Nuggets",
           "manager": "Rob Clarke",
@@ -7821,7 +7813,7 @@
           "event_total": 69
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 539303,
           "team": "Tekkerslovakia",
           "manager": "Dale Stewart",
@@ -7829,7 +7821,7 @@
           "event_total": 47
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 620900,
           "team": "Blink-1 Eto’o",
           "manager": "Hussain Ashraf",
@@ -7837,7 +7829,7 @@
           "event_total": 58
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 634916,
           "team": "ArseKickers FC",
           "manager": "Galal Eldaw",
@@ -7845,7 +7837,7 @@
           "event_total": 47
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 646038,
           "team": "The Chorley Rovers",
           "manager": "Jack Bullon",
@@ -7853,7 +7845,7 @@
           "event_total": 61
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 2648929,
           "team": "waimak utd",
           "manager": "Delaine Barker",
@@ -7861,7 +7853,7 @@
           "event_total": 46
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 3113348,
           "team": "Palmer's Pint",
           "manager": "Minja Culibrk",
@@ -7869,7 +7861,7 @@
           "event_total": 63
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 3530273,
           "team": "Andoni Areola",
           "manager": "ellis cuzak",
@@ -7877,7 +7869,7 @@
           "event_total": 53
         },
         {
-          "rank": 969,
+          "rank": 968,
           "entry": 8250343,
           "team": "AaryanTellUsAJoke",
           "manager": "Oliver Browning",
@@ -7885,7 +7877,7 @@
           "event_total": 39
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 37332,
           "team": "Jacob's Crackers",
           "manager": "Andrew Whillians",
@@ -7893,7 +7885,7 @@
           "event_total": 62
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 42652,
           "team": "Always Captain Salah",
           "manager": "Danny Edwards",
@@ -7901,7 +7893,7 @@
           "event_total": 55
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 64395,
           "team": "Spartacus666",
           "manager": "Nemanja Lisov",
@@ -7909,7 +7901,7 @@
           "event_total": 76
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 106618,
           "team": "JK Way",
           "manager": "Jakkrit L.",
@@ -7917,7 +7909,7 @@
           "event_total": 61
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 116484,
           "team": "ABCDE FC",
           "manager": "Hammad Hamid",
@@ -7925,7 +7917,7 @@
           "event_total": 55
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 121529,
           "team": "Not Too Xabi",
           "manager": "Andrew Pawiak",
@@ -7933,7 +7925,7 @@
           "event_total": 41
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 123575,
           "team": "Los Capituladores",
           "manager": "Ted Maw",
@@ -7941,7 +7933,7 @@
           "event_total": 59
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 137192,
           "team": "Sonic Boom!!!",
           "manager": "Gavin Teasdale",
@@ -7949,7 +7941,7 @@
           "event_total": 57
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 198273,
           "team": "ATTC",
           "manager": "Ben clissold",
@@ -7957,7 +7949,7 @@
           "event_total": 45
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 894023,
           "team": "Silky Skills",
           "manager": "Peter Mills",
@@ -7965,7 +7957,7 @@
           "event_total": 29
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 6483803,
           "team": "luktenavgull",
           "manager": "Ola Pran",
@@ -7973,7 +7965,7 @@
           "event_total": 56
         },
         {
-          "rank": 985,
+          "rank": 984,
           "entry": 6489874,
           "team": "Tragic Magic FC",
           "manager": "Gary Sebel",
@@ -7981,7 +7973,7 @@
           "event_total": 57
         },
         {
-          "rank": 997,
+          "rank": 996,
           "entry": 311275,
           "team": "Brief Cherki",
           "manager": "David Ashford",
@@ -7989,7 +7981,7 @@
           "event_total": 62
         },
         {
-          "rank": 997,
+          "rank": 996,
           "entry": 1124377,
           "team": "Darventry FC",
           "manager": "Michael Gilbert",
@@ -7997,7 +7989,7 @@
           "event_total": 50
         },
         {
-          "rank": 997,
+          "rank": 996,
           "entry": 2094388,
           "team": "Now I'm a Baleba.",
           "manager": "John Anderson",
@@ -8005,12 +7997,20 @@
           "event_total": 51
         },
         {
-          "rank": 997,
+          "rank": 996,
           "entry": 2168457,
           "team": "tieleman-chus",
           "manager": "Muhammad Fathurrahman",
           "total": 790,
           "event_total": 52
+        },
+        {
+          "rank": 1000,
+          "entry": 2893138,
+          "team": "Sisarras FC",
+          "manager": "Néstor García",
+          "total": 790,
+          "event_total": 67
         }
       ]
     },
