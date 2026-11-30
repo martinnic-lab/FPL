@@ -102,6 +102,9 @@ def main():
     p.add_argument("--output",default="/tmp/fpl-agents.json")
     a=p.parse_args()
     report=run(safe_load(a.official),safe_load(a.external))
+    if a.agent!="all":
+        report={"generated_at_utc":report["generated_at_utc"],"entry_id":report["entry_id"],
+                "gameweek":report["gameweek"],"agent":next(x for x in report["agents"] if x["agent"]==a.agent)}
     pathlib.Path(a.output).write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
     print(json.dumps({"gameweek":report["gameweek"],"report":report.get("agent",{}).get("agent","aggregated"),
                       "status":report.get("agent",{}).get("status",report.get("recommendation_status"))},indent=2))
