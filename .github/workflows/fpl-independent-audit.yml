@@ -51,3 +51,33 @@ jobs:
             /tmp/fpl-models.json
             /tmp/fpl-research.json
           if-no-files-found: warn
+
+  independent-agents:
+    if: github.event_name != 'pull_request'
+    needs: regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        agent: [forecast, minutes, legality, six_gw_strategy, red_team]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh official public data
+        continue-on-error: true
+        run: python -m scripts.refresh_snapshot --output /tmp/fpl-public.json
+      - name: Retrieve external provider projections
+        continue-on-error: true
+        run: python -m scripts.collect_external --output /tmp/fpl-models.json
+      - name: Run independent specialist agent
+        run: python -m scripts.research_agents --agent ${{ matrix.agent }} --official data/latest-summary.json --external /tmp/fpl-models.json --output /tmp/agent-${{ matrix.agent }}.json
+      - name: Publish independent agent findings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-${{ matrix.agent }}
+          path: /tmp/agent-${{ matrix.agent }}.json
+          if-no-files-found: warn
