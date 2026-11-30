@@ -96,12 +96,13 @@ def run(official,external):
 
 def main():
     p=argparse.ArgumentParser()
+    p.add_argument("--agent",choices=["forecast","minutes","legality","six_gw_strategy","red_team","all"],default="all")
     p.add_argument("--official",default="data/latest-summary.json")
     p.add_argument("--external",default="/tmp/fpl-models.json")
     p.add_argument("--output",default="/tmp/fpl-agents.json")
     a=p.parse_args()
     report=run(safe_load(a.official),safe_load(a.external))
     pathlib.Path(a.output).write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
-    print(json.dumps({"gameweek":report["gameweek"],"agents":[x["agent"]+":"+x["status"] for x in report["agents"]],
-                      "plans":len(report["plans"]),"status":report["recommendation_status"]},indent=2))
+    print(json.dumps({"gameweek":report["gameweek"],"report":report.get("agent",{}).get("agent","aggregated"),
+                      "status":report.get("agent",{}).get("status",report.get("recommendation_status"))},indent=2))
 if __name__=="__main__":main()
