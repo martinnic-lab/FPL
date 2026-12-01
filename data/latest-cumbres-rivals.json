@@ -2,9 +2,9 @@
   "entry_id": 1580840,
   "league_id": 602612,
   "league_name": "7ma Fantasy PL Cumbresina",
-  "collected_at_utc": "2026-11-30T08:28:02.953642+00:00",
+  "collected_at_utc": "2026-12-01T06:54:35.965796+00:00",
   "public_picks_gameweek": 12,
-  "current_gameweek_finished": false,
+  "current_gameweek_finished": true,
   "private_live_squad_verified": false,
   "standings": [
     {
@@ -926,7 +926,7 @@
       "rank": 18,
       "entry": 6915320,
       "team": "FC Village",
-      "total": 639,
+      "total": 647,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [

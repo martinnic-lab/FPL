@@ -1,31 +1,31 @@
 {
-  "current_weighted_points": 60.874,
+  "current_weighted_points": 60.502,
   "current_lineups": {
     "13": {
       "xi": [
         496,
         31,
         8,
-        115,
         236,
         68,
-        154,
+        268,
         411,
         249,
         166,
-        449
+        449,
+        399
       ],
       "bench": [
-        268,
-        399,
+        115,
+        154,
         259,
         111
       ],
-      "captain": 249,
-      "vice": 68,
-      "expected": 60.874,
-      "bench_boost_increment": 6.951,
-      "triple_captain_increment": 6.948
+      "captain": 68,
+      "vice": 249,
+      "expected": 60.502,
+      "bench_boost_increment": 5.64,
+      "triple_captain_increment": 7.245
     }
   },
   "status": "lineup_only",
@@ -56,8 +56,8 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-11-30T08:27:56.710308+00:00",
-  "snapshot_collected_at_utc": "2026-11-30T08:27:56.304013Z",
+  "generated_at_utc": "2026-12-01T06:54:26.529824+00:00",
+  "snapshot_collected_at_utc": "2026-12-01T06:54:26.247465Z",
   "public_squad_gw": 12,
   "forecast_gameweeks": [
     13
