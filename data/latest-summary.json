@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-01T06:54:26.247465Z",
-  "latest_public_squad_gameweek": 12,
+  "collected_at_utc": "2026-12-02T05:49:23.707082Z",
+  "latest_public_squad_gameweek": 13,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
   "current_bank_verified": false,
   "current_free_transfers_verified": false,
   "current_selling_prices_verified": false,
-  "current_gameweek": 12,
-  "current_gameweek_finished": true,
-  "current_gameweek_data_checked": true,
-  "latest_public_squad_gameweek_finished": true,
-  "next_gameweek": 13,
-  "next_deadline_utc": "2026-12-01T18:30:00Z",
+  "current_gameweek": 13,
+  "current_gameweek_finished": false,
+  "current_gameweek_data_checked": false,
+  "latest_public_squad_gameweek_finished": false,
+  "next_gameweek": 14,
+  "next_deadline_utc": "2026-12-05T11:00:00Z",
   "squad": [
     {
       "id": 496,
@@ -64,16 +64,16 @@
       "chance_next_round": null
     },
     {
-      "id": 236,
-      "name": "Dewsbury-Hall",
-      "club": "EVE",
+      "id": 112,
+      "name": "Van Hecke",
+      "club": "TOT",
       "position": 5,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 67,
+      "current_market_price_tenths": 53,
       "status": "a",
       "news": "",
-      "chance_next_round": null
+      "chance_next_round": 100
     },
     {
       "id": 68,
@@ -93,20 +93,20 @@
       "club": "CHE",
       "position": 7,
       "captain": false,
-      "vice_captain": true,
+      "vice_captain": false,
       "current_market_price_tenths": 97,
       "status": "a",
       "news": "",
       "chance_next_round": 100
     },
     {
-      "id": 268,
-      "name": "King",
-      "club": "FUL",
+      "id": 366,
+      "name": "Wirtz",
+      "club": "LIV",
       "position": 8,
-      "captain": false,
+      "captain": true,
       "vice_captain": false,
-      "current_market_price_tenths": 53,
+      "current_market_price_tenths": 77,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -117,7 +117,7 @@
       "club": "MCI",
       "position": 9,
       "captain": false,
-      "vice_captain": false,
+      "vice_captain": true,
       "current_market_price_tenths": 157,
       "status": "a",
       "news": "",
@@ -140,7 +140,7 @@
       "name": "N.Jackson",
       "club": "AVL",
       "position": 11,
-      "captain": true,
+      "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 73,
       "status": "a",
@@ -160,10 +160,22 @@
       "chance_next_round": null
     },
     {
+      "id": 236,
+      "name": "Dewsbury-Hall",
+      "club": "EVE",
+      "position": 13,
+      "captain": false,
+      "vice_captain": false,
+      "current_market_price_tenths": 67,
+      "status": "a",
+      "news": "",
+      "chance_next_round": null
+    },
+    {
       "id": 449,
       "name": "Hall",
       "club": "NEW",
-      "position": 13,
+      "position": 14,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 51,
@@ -172,31 +184,35 @@
       "chance_next_round": 100
     },
     {
-      "id": 399,
-      "name": "Cherki",
-      "club": "MCI",
-      "position": 14,
-      "captain": false,
-      "vice_captain": false,
-      "current_market_price_tenths": 77,
-      "status": "a",
-      "news": "",
-      "chance_next_round": null
-    },
-    {
-      "id": 259,
-      "name": "Diop",
-      "club": "IPS",
+      "id": 268,
+      "name": "King",
+      "club": "FUL",
       "position": 15,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 38,
+      "current_market_price_tenths": 53,
       "status": "a",
       "news": "",
-      "chance_next_round": null
+      "chance_next_round": 100
     }
   ],
   "confirmed_public_transfers_recent": [
+    {
+      "gameweek": 13,
+      "time": "2026-11-29T22:38:55.275091Z",
+      "out": "Diop",
+      "in": "Van Hecke",
+      "out_cost_tenths": 39,
+      "in_cost_tenths": 52
+    },
+    {
+      "gameweek": 13,
+      "time": "2026-11-29T21:03:14.340449Z",
+      "out": "Cherki",
+      "in": "Wirtz",
+      "out_cost_tenths": 78,
+      "in_cost_tenths": 76
+    },
     {
       "gameweek": 11,
       "time": "2026-11-08T18:10:41.879111Z",
@@ -384,21 +400,6 @@
   ],
   "recent_results": [
     {
-      "event": 5,
-      "points": 53,
-      "total_points": 310,
-      "rank": 3364483,
-      "rank_sort": 3384571,
-      "overall_rank": 3544727,
-      "percentile_rank": 35,
-      "overall_rank_percentage": "33",
-      "bank": 1,
-      "value": 1001,
-      "event_transfers": 0,
-      "event_transfers_cost": 0,
-      "points_on_bench": 4
-    },
-    {
       "event": 6,
       "points": 65,
       "total_points": 375,
@@ -502,6 +503,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 11
+    },
+    {
+      "event": 13,
+      "points": 0,
+      "total_points": 686,
+      "rank": 10090321,
+      "rank_sort": 10254634,
+      "overall_rank": 2809627,
+      "percentile_rank": 90,
+      "overall_rank_percentage": "25",
+      "bank": 12,
+      "value": 1013,
+      "event_transfers": 2,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "used_chips": [
