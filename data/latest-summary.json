@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-02T05:49:23.707082Z",
+  "collected_at_utc": "2026-12-03T10:16:47.523826Z",
   "latest_public_squad_gameweek": 13,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -94,7 +94,7 @@
       "position": 7,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 97,
+      "current_market_price_tenths": 96,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -106,7 +106,7 @@
       "position": 8,
       "captain": true,
       "vice_captain": false,
-      "current_market_price_tenths": 77,
+      "current_market_price_tenths": 78,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -142,7 +142,7 @@
       "position": 11,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 73,
+      "current_market_price_tenths": 72,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -506,18 +506,18 @@
     },
     {
       "event": 13,
-      "points": 0,
-      "total_points": 686,
-      "rank": 10090321,
-      "rank_sort": 10254634,
-      "overall_rank": 2809627,
-      "percentile_rank": 90,
-      "overall_rank_percentage": "25",
+      "points": 44,
+      "total_points": 730,
+      "rank": 3511248,
+      "rank_sort": 3519300,
+      "overall_rank": 2702470,
+      "percentile_rank": 35,
+      "overall_rank_percentage": "24",
       "bank": 12,
       "value": 1013,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 4
     }
   ],
   "used_chips": [
