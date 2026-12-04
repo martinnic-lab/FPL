@@ -6,13 +6,13 @@
         496,
         115,
         112,
-        68,
+        449,
+        236,
         366,
+        68,
         411,
         249,
         166,
-        236,
-        449,
         268
       ],
       "bench": [
@@ -56,8 +56,8 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-12-04T08:56:51.327449+00:00",
-  "snapshot_collected_at_utc": "2026-12-04T08:56:51.059128Z",
+  "generated_at_utc": "2026-12-04T23:16:50.287157+00:00",
+  "snapshot_collected_at_utc": "2026-12-04T23:16:49.891638Z",
   "public_squad_gw": 13,
   "forecast_gameweeks": [
     14
