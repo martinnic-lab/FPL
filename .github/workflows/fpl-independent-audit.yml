@@ -53,27 +53,31 @@ jobs:
           if-no-files-found: warn
 
   independent-agents:
-    if: github.event_name != 'pull_request'
-    needs: regression
+    needs: live-audit
+    if: ${{ !cancelled() && github.event_name != 'pull_request' && needs.live-audit.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
-        agent: [forecast, minutes, legality, six_gw_strategy, red_team]
+        agent: [forecast, minutes, legality, six_gw_strategy, red_team, all]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Refresh official public data
-        continue-on-error: true
-        run: python -m scripts.refresh_snapshot --output /tmp/fpl-public.json
-      - name: Retrieve external provider projections
-        continue-on-error: true
-        run: python -m scripts.collect_external --output /tmp/fpl-models.json
-      - name: Run independent specialist agent
-        run: python -m scripts.research_agents --agent ${{ matrix.agent }} --official data/latest-summary.json --external /tmp/fpl-models.json --output /tmp/agent-${{ matrix.agent }}.json
+      - name: Download the shared validated squad and model reports
+        uses: actions/download-artifact@v4
+        with:
+          name: fpl-audit
+          path: /tmp/fpl-inputs
+      - name: Run specialist or combined research report
+        run: >-
+          python -m scripts.research_agents
+          --agent ${{ matrix.agent }}
+          --official /tmp/fpl-inputs/fpl-audit.json
+          --external /tmp/fpl-inputs/fpl-models.json
+          --output /tmp/agent-${{ matrix.agent }}.json
       - name: Publish independent agent findings
         if: always()
         uses: actions/upload-artifact@v4
