@@ -51,7 +51,11 @@ def audit(snapshot, bootstrap, fixtures, live, now=None):
             "next_gw":upcoming["id"] if upcoming else None,"deadline_utc":upcoming["deadline_time"] if upcoming else None,
             "status":"BLOCKED" if issues else "CONDITIONAL" if warnings else "PASS",
             "errors":issues,"warnings":warnings,"players":players,
-            "future_fixtures_count":len(future),"official_player_catalog":[{"id":p["id"],"name":p["web_name"],"club":teams[p["team"]],"position":p["element_type"],"price_tenths":p["now_cost"]} for p in elements.values()],"recommendations_allowed":not issues and not warnings}
+            "squad_scope":snapshot.get("squad_scope"),
+            "latest_public_squad_gameweek":snapshot.get("latest_public_squad_gameweek"),
+            **{field:snapshot.get(field) is True for field in ("live_predeadline_team_verified",
+              "current_bank_verified", "current_free_transfers_verified", "current_selling_prices_verified")},
+            "future_fixtures_count":len(future),"official_player_catalog":[{"id":p["id"],"name":p["web_name"],"club":teams[p["team"]],"position":p["element_type"],"price_tenths":p["now_cost"],"status":p["status"]} for p in elements.values()],"recommendations_allowed":not issues and not warnings}
     return report
 
 def main():
