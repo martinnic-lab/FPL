@@ -18,7 +18,24 @@ def audit(snapshot, bootstrap, fixtures, live, now=None):
     current = next((e for e in bootstrap["events"] if e.get("is_current")), None)
     upcoming = next((e for e in bootstrap["events"] if e.get("is_next")), None)
     if snapshot.get("entry_id") != ENTRY: issues.append("wrong_entry")
-    if len(snapshot.get("squad", [])) != 15: issues.append("squad_not_15")
+    published_gw = snapshot.get("latest_public_squad_gameweek")
+    latest_chip = snapshot.get("latest_public_chip")
+    if any(c.get("name") == "freehit" and c.get("event") == published_gw
+           for c in snapshot.get("used_chips", [])):
+        latest_chip = "freehit"
+    planning_scope = snapshot.get("planning_squad_scope", snapshot.get("squad_scope"))
+    planning_gw = snapshot.get("planning_squad_gameweek", published_gw)
+    planning = snapshot.get("planning_squad", snapshot.get("squad", []))
+    if latest_chip == "unknown" or planning_scope in ("free_hit_baseline_unavailable", "public_chip_status_unverified"):
+        issues.append("planning_squad_unavailable")
+    if latest_chip == "freehit":
+        if (planning_scope != "pre_free_hit_public_baseline" or type(published_gw) is not int
+            or planning_gw != published_gw - 1 or "planning_squad" not in snapshot):
+            issues.append("free_hit_baseline_unavailable")
+            planning = []
+        else:
+            warnings.append("post_free_hit_public_baseline_not_editable_team")
+    if len(planning) != 15: issues.append("squad_not_15")
     if snapshot.get("squad_scope") != "post_deadline_public_only": warnings.append("unknown_squad_scope")
     if not snapshot.get("live_predeadline_team_verified"): warnings.append("editable_team_unverified")
     for field in ("current_bank_verified", "current_free_transfers_verified", "current_selling_prices_verified"):
@@ -28,9 +45,9 @@ def audit(snapshot, bootstrap, fixtures, live, now=None):
     if upcoming and snapshot.get("next_gameweek") != upcoming["id"]: issues.append("next_gameweek_mismatch")
     if upcoming and snapshot.get("next_deadline_utc") != upcoming["deadline_time"]: issues.append("deadline_mismatch")
     live_by_id = {e["id"]:e for e in (live or {}).get("elements",[])}
-    squad_ids=[old["id"] for old in snapshot.get("squad",[])]
+    squad_ids=[old["id"] for old in planning]
     if len(set(squad_ids))!=len(squad_ids):issues.append("duplicate_squad_player_ids")
-    for old in snapshot.get("squad",[]):
+    for old in planning:
         p=elements.get(old["id"])
         if not p:
             issues.append(f"missing_player_id:{old['id']}");continue
@@ -52,7 +69,9 @@ def audit(snapshot, bootstrap, fixtures, live, now=None):
             "status":"BLOCKED" if issues else "CONDITIONAL" if warnings else "PASS",
             "errors":issues,"warnings":warnings,"players":players,
             "squad_scope":snapshot.get("squad_scope"),
-            "latest_public_squad_gameweek":snapshot.get("latest_public_squad_gameweek"),
+            "latest_public_squad_gameweek":published_gw,
+            "latest_public_chip":latest_chip, "planning_squad_gameweek":planning_gw,
+            "planning_squad_scope":planning_scope,
             **{field:snapshot.get(field) is True for field in ("live_predeadline_team_verified",
               "current_bank_verified", "current_free_transfers_verified", "current_selling_prices_verified")},
             "future_fixtures_count":len(future),"official_player_catalog":[{"id":p["id"],"name":p["web_name"],"club":teams[p["team"]],"position":p["element_type"],"price_tenths":p["now_cost"],"status":p["status"]} for p in elements.values()],"recommendations_allowed":not issues and not warnings}

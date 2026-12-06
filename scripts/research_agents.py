@@ -136,6 +136,9 @@ def run(official,external):
             "official_errors":official.get("errors", []),
             "published_squad_gameweek":official.get("latest_public_squad_gameweek"),
             "squad_scope":official.get("squad_scope"),
+            "latest_public_chip":official.get("latest_public_chip"),
+            "planning_squad_gameweek":official.get("planning_squad_gameweek"),
+            "planning_squad_scope":official.get("planning_squad_scope"),
             "recommendation_status":"PROVISIONAL_RESEARCH_ONLY",
             "automatic_transfers":False,
             "approval_gate":"No numerical six-GW ranking or affordability until actual provider and private squad data pass."}

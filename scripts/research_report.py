@@ -12,7 +12,8 @@ def make_report(official,external):
         return {"status":"BLOCKED","reason":"invalid_official_position_composition",
                 "transfer_recommendation_authorized":False,"sources":{}}
     sources={}
-    for name,model in external.get("providers",{}).items():
+    providers = external.get("providers", {}) if official.get("status") != "BLOCKED" else {}
+    for name,model in providers.items():
         values={str(k):v for k,v in model.get("players",{}).items()}
         if len(squad)!=15 or any(str(p["id"]) not in values for p in squad):
             sources[name]={"status":"INSUFFICIENT_SQUAD_PROJECTIONS"};continue
@@ -22,6 +23,8 @@ def make_report(official,external):
     return {"status":"BLOCKED" if official.get("status")=="BLOCKED" or external.get("status")=="BLOCKED" else "CONDITIONAL",
             "entry_id":official.get("entry_id"),"next_gw":official.get("next_gw"),
             "deadline_utc":official.get("deadline_utc"),"sources":sources,
+            "planning_squad_gameweek":official.get("planning_squad_gameweek"),
+            "planning_squad_scope":official.get("planning_squad_scope"),
             "transfer_recommendation_authorized":False,
             "why_not":["Live editable squad, actual bank, free transfers and selling prices not authenticated",
                        "No multi-gameweek model horizon from these two sources",

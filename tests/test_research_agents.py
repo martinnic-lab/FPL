@@ -31,7 +31,7 @@ def reports():
                  "elements": elements,
                  "events": [{"id": 13, "is_current": True},
                             {"id": 14, "is_next": True, "deadline_time": DEADLINE}]}
-    picks = {"picks": [{"element": i} for i in range(1, 16)]}
+    picks = {"active_chip": None, "picks": [{"element": i} for i in range(1, 16)]}
     snapshot = build(bootstrap, picks, 13, NOW)
     official = audit(snapshot, bootstrap, [{"event": 14, "finished": False}], {}, NOW)
     values = {str(i): 2 for i in range(1, 16)}
