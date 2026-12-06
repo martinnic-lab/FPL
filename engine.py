@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 from chip_planner import chip_screen
 from projection_inputs import load_projections
+from scripts.planning_squad import select
 
 POSITIONS = {1: 2, 2: 5, 3: 5, 4: 3}
 MAX_CLUB = 3
@@ -186,12 +187,21 @@ def main():
     players = {p["id"]: p for p in b["elements"]}
     weeks, forecasts = load_projections(args.projections, b) if args.projections else baseline_forecast(b, fixtures)
     gw = max(map(int, snapshot["squads"]))
-    picks = snapshot["squads"][str(gw)]["source"]["data"]["picks"]
+    def payload(week):
+        return snapshot["squads"].get(str(week), {}).get("source", {}).get("data", {})
+    picks, planning_gw, planning_scope = select(gw, payload(gw), payload(gw - 1))
     ids = [p["element"] for p in picks]
-    live = json.loads(Path(args.live).read_text()) if args.live else {}
+    # A finance-only override cannot establish who is in the editable team after a Free Hit.
+    live = json.loads(Path(args.live).read_text()) if args.live and planning_scope == "post_deadline_public_only" else {}
     sell = {int(k): v for k, v in live.get("sell_prices_tenths", {}).items()} if live else None
-    result = optimize(ids, players, weeks, forecasts, live.get("bank_tenths"),
-                      sell, live.get("free_transfers"))
+    if not legal_squad(ids, players):
+        result = {"status": "planning_squad_unavailable", "current_lineups": {},
+                  "caveats": ["No verified public planning baseline; do not use scoring picks for transfers."]}
+    else:
+        result = optimize(ids, players, weeks, forecasts, live.get("bank_tenths"),
+                          sell, live.get("free_transfers"))
+        if planning_scope == "pre_free_hit_public_baseline":
+            result["caveats"].append("Pre-Free-Hit public baseline only; check the editable squad, bank, and transfers.")
     result["chip_screen"] = chip_screen(result["current_lineups"], snapshot["sources"]["history"]["data"].get("chips", []))
     if not args.projections or len(weeks) < 6:
         result["chip_screen"]["status"] = "insufficient_future_forecasts_for_chip_scheduling"
@@ -204,7 +214,8 @@ def main():
         result["caveats"].append("External forecasts are not validated by this engine for statistical calibration; inspect provenance.")
     result.update({"generated_at_utc": datetime.now(timezone.utc).isoformat(),
                    "snapshot_collected_at_utc": snapshot["completed_at"],
-                   "public_squad_gw": gw, "forecast_gameweeks": weeks,
+                   "public_squad_gw": gw, "planning_squad_gw": planning_gw,
+                   "planning_squad_scope": planning_scope, "forecast_gameweeks": weeks,
                    "forecast_method": "external_user_supplied" if args.projections else "uncalibrated_official_ep_next_next_gw_only",
                    "live_team_verified": bool(live),
                    "cumbres_is_optimizer_input": False})

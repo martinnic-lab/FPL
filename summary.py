@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sys
+from scripts.planning_squad import pick_chip, select
 
 def build(snapshot):
     bootstrap = snapshot["sources"]["bootstrap"]["data"]
@@ -18,8 +19,11 @@ def build(snapshot):
         next_event = next((e for e in events if not e.get("finished") and
                            datetime.fromisoformat(e["deadline_time"].replace("Z", "+00:00")) >
                            datetime.now(timezone.utc)), None)
-    squad = snapshot["squads"].get(str(latest)) if latest else None
-    picks = squad["source"]["data"]["picks"] if squad else []
+    def payload(gw):
+        return snapshot["squads"].get(str(gw), {}).get("source", {}).get("data", {})
+    published = payload(latest)
+    planning, planning_gw, planning_scope = select(latest, published, payload(latest - 1) if latest else None)
+    picks = published.get("picks", [])
     player_rows = []
     for pick in sorted(picks, key=lambda p: p["position"]):
         p = players[pick["element"]]
@@ -57,11 +61,19 @@ def build(snapshot):
         "next_gameweek": next_event["id"] if next_event else None,
         "next_deadline_utc": next_event["deadline_time"] if next_event else None,
         "squad": player_rows,
+        "latest_public_chip": pick_chip(published),
+        "planning_squad_gameweek": planning_gw,
+        "planning_squad_scope": planning_scope,
+        "planning_squad": [{"id": p["id"], "name": p["web_name"], "club": teams.get(p["team"]),
+                            "position": p.get("element_type"), "status": p["status"],
+                            "news": p.get("news", ""), "current_market_price_tenths": p["now_cost"]}
+                           for p in (players[pick["element"]] for pick in planning)],
         "confirmed_public_transfers_recent": compact_transfers,
         "recent_results": gameweeks[-8:],
         "used_chips": history.get("chips", []),
         "notes": [
             "Public picks represent the most recently published deadline, not the live editable team.",
+            "Use planning_squad for future analysis; squad and transfers can include temporary Free Hit moves.",
             "Market prices are not the manager's selling prices.",
             "Public transfer publication may lag live changes.",
             "Do not prescribe an unconditional affordable transfer without live bank, selling prices and FT count.",
