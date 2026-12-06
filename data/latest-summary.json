@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-06T17:11:36.889068Z",
+  "collected_at_utc": "2026-12-06T17:18:31.547355Z",
   "latest_public_squad_gameweek": 14,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -194,6 +194,146 @@
       "status": "a",
       "news": "",
       "chance_next_round": null
+    }
+  ],
+  "latest_public_chip": "freehit",
+  "planning_squad_gameweek": 13,
+  "planning_squad_scope": "pre_free_hit_public_baseline",
+  "planning_squad": [
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "club": "TOT",
+      "position": 1,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 45
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "club": "BHA",
+      "position": 2,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 57
+    },
+    {
+      "id": 112,
+      "name": "Van Hecke",
+      "club": "TOT",
+      "position": 2,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 53
+    },
+    {
+      "id": 449,
+      "name": "Hall",
+      "club": "NEW",
+      "position": 2,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 52
+    },
+    {
+      "id": 236,
+      "name": "Dewsbury-Hall",
+      "club": "EVE",
+      "position": 3,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 67
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "club": "LIV",
+      "position": 3,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 79
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "club": "BOU",
+      "position": 3,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 70
+    },
+    {
+      "id": 154,
+      "name": "Palmer",
+      "club": "CHE",
+      "position": 3,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 95
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "club": "MCI",
+      "position": 4,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 157
+    },
+    {
+      "id": 249,
+      "name": "Barry",
+      "club": "EVE",
+      "position": 4,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 57
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "club": "AVL",
+      "position": 4,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 72
+    },
+    {
+      "id": 111,
+      "name": "Steele",
+      "club": "BHA",
+      "position": 1,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 39
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "club": "ARS",
+      "position": 2,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 57
+    },
+    {
+      "id": 31,
+      "name": "Konsa",
+      "club": "ARS",
+      "position": 2,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 48
+    },
+    {
+      "id": 268,
+      "name": "King",
+      "club": "FUL",
+      "position": 3,
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
+      "current_market_price_tenths": 52
     }
   ],
   "confirmed_public_transfers_recent": [
@@ -534,6 +674,7 @@
   ],
   "notes": [
     "Public picks represent the most recently published deadline, not the live editable team.",
+    "Use planning_squad for future analysis; squad and transfers can include temporary Free Hit moves.",
     "Market prices are not the manager's selling prices.",
     "Public transfer publication may lag live changes.",
     "Do not prescribe an unconditional affordable transfer without live bank, selling prices and FT count.",

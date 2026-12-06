@@ -2,7 +2,7 @@
   "entry_id": 1580840,
   "league_id": 602612,
   "league_name": "7ma Fantasy PL Cumbresina",
-  "collected_at_utc": "2026-12-06T17:11:49.018580+00:00",
+  "collected_at_utc": "2026-12-06T17:18:34.523925+00:00",
   "public_picks_gameweek": 14,
   "current_gameweek_finished": false,
   "private_live_squad_verified": false,
@@ -118,7 +118,7 @@
       "rank": 3,
       "entry": 5775192,
       "team": "HereWeGo NewChamp",
-      "total": 892,
+      "total": 891,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -172,7 +172,7 @@
       "rank": 4,
       "entry": 4271117,
       "team": "Garzenal",
-      "total": 859,
+      "total": 858,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -278,7 +278,7 @@
       "rank": 6,
       "entry": 8269262,
       "team": "TeLoEnclochoFC",
-      "total": 836,
+      "total": 835,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -858,7 +858,7 @@
       "rank": 17,
       "entry": 4779604,
       "team": "El Fiura",
-      "total": 789,
+      "total": 788,
       "captain": "Wirtz",
       "captain_id": 366,
       "squad_player_ids": [
