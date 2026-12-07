@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-06T17:18:31.547355Z",
+  "collected_at_utc": "2026-12-07T08:18:30.142291Z",
   "latest_public_squad_gameweek": 14,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -118,7 +118,7 @@
       "position": 9,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 157,
+      "current_market_price_tenths": 158,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -130,7 +130,7 @@
       "position": 10,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 62,
+      "current_market_price_tenths": 63,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -142,7 +142,7 @@
       "position": 11,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 72,
+      "current_market_price_tenths": 71,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -252,7 +252,7 @@
       "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 79
+      "current_market_price_tenths": 80
     },
     {
       "id": 68,
@@ -279,7 +279,7 @@
       "position": 4,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 157
+      "current_market_price_tenths": 158
     },
     {
       "id": 249,
@@ -297,7 +297,7 @@
       "position": 4,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 72
+      "current_market_price_tenths": 71
     },
     {
       "id": 111,
@@ -646,13 +646,13 @@
     },
     {
       "event": 14,
-      "points": 67,
-      "total_points": 803,
-      "rank": 140367,
-      "rank_sort": 142535,
-      "overall_rank": 1542130,
+      "points": 71,
+      "total_points": 807,
+      "rank": 322560,
+      "rank_sort": 326766,
+      "overall_rank": 1705745,
       "percentile_rank": 5,
-      "overall_rank_percentage": "14",
+      "overall_rank_percentage": "15",
       "bank": 12,
       "value": 1012,
       "event_transfers": 0,
