@@ -1,13 +1,13 @@
 {
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-07T08:18:31.000258+00:00",
+  "collected_at_utc": "2026-12-08T05:03:59.530548+00:00",
   "source": "https://fantasy.premierleague.com/api/entry/1580840/",
   "classic": [
     {
       "league_id": 1774,
       "league_name": "Fantasy Football Scout Members",
       "standings_source": "https://fantasy.premierleague.com/api/leagues-classic/1774/standings/",
-      "my_position": 8037,
+      "my_position": 8062,
       "my_total": null,
       "entries_fetched": 1000,
       "complete": false,
@@ -8084,8 +8084,8 @@
           "entry": 5888084,
           "team": "MELLI 11",
           "manager": "Tomás Mejía Giraldo",
-          "total": 758,
-          "event_total": 52
+          "total": 760,
+          "event_total": 54
         },
         {
           "rank": 9,
@@ -8108,8 +8108,8 @@
           "entry": 8485377,
           "team": "dmm fc",
           "manager": "Daniel Meza",
-          "total": 705,
-          "event_total": 43
+          "total": 706,
+          "event_total": 44
         }
       ]
     },
@@ -8394,8 +8394,8 @@
           "entry": 8860108,
           "team": "Rooney Tunes",
           "manager": "Alejandro Cruz",
-          "total": 836,
-          "event_total": 54
+          "total": 838,
+          "event_total": 56
         },
         {
           "rank": 16,
@@ -8431,19 +8431,19 @@
         },
         {
           "rank": 20,
+          "entry": 7149843,
+          "team": "CrackBabyBasketball",
+          "manager": "Daniel Pardo",
+          "total": 827,
+          "event_total": 71
+        },
+        {
+          "rank": 21,
           "entry": 5621832,
           "team": "Sardinas FC",
           "manager": "Federico Lenis",
           "total": 823,
           "event_total": 64
-        },
-        {
-          "rank": 21,
-          "entry": 7149843,
-          "team": "CrackBabyBasketball",
-          "manager": "Daniel Pardo",
-          "total": 819,
-          "event_total": 63
         },
         {
           "rank": 22,
@@ -8522,8 +8522,8 @@
           "entry": 8579190,
           "team": "Cebras FC",
           "manager": "Nicholas Jordan",
-          "total": 777,
-          "event_total": 41
+          "total": 779,
+          "event_total": 43
         },
         {
           "rank": 32,
@@ -8546,24 +8546,24 @@
           "entry": 6739491,
           "team": "Roll With It FC",
           "manager": "Esteban Aristizabal",
-          "total": 758,
-          "event_total": 31
+          "total": 766,
+          "event_total": 39
         },
         {
           "rank": 35,
+          "entry": 8703797,
+          "team": "Farmeo de Aura FC",
+          "manager": "Tomas Felipe Rojas Trujillo",
+          "total": 759,
+          "event_total": 37
+        },
+        {
+          "rank": 36,
           "entry": 5463138,
           "team": "Bilardios",
           "manager": "Ricardo Bojanini",
           "total": 757,
           "event_total": 33
-        },
-        {
-          "rank": 36,
-          "entry": 8703797,
-          "team": "Farmeo de Aura FC",
-          "manager": "Tomas Felipe Rojas Trujillo",
-          "total": 756,
-          "event_total": 34
         },
         {
           "rank": 37,
@@ -8586,8 +8586,8 @@
           "entry": 7480243,
           "team": "Hoy va a suceder FC",
           "manager": "Nicolás Segura",
-          "total": 726,
-          "event_total": 34
+          "total": 728,
+          "event_total": 36
         },
         {
           "rank": 40,
@@ -8599,6 +8599,14 @@
         },
         {
           "rank": 41,
+          "entry": 3150666,
+          "team": "Athletic-Hampton Utd",
+          "manager": "Fernando Cardenas",
+          "total": 705,
+          "event_total": 67
+        },
+        {
+          "rank": 42,
           "entry": 5297861,
           "team": "JG14 F.C",
           "manager": "Jacobo Gallego",
@@ -8606,20 +8614,12 @@
           "event_total": 35
         },
         {
-          "rank": 42,
-          "entry": 3150666,
-          "team": "Athletic-Hampton Utd",
-          "manager": "Fernando Cardenas",
-          "total": 699,
-          "event_total": 61
-        },
-        {
           "rank": 43,
           "entry": 8780785,
           "team": "Deportes Tigrillo",
           "manager": "Ricardo Echavarria",
-          "total": 633,
-          "event_total": 56
+          "total": 634,
+          "event_total": 57
         }
       ]
     }
