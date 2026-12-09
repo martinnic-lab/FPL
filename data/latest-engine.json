@@ -56,8 +56,8 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-12-08T20:29:30.653906+00:00",
-  "snapshot_collected_at_utc": "2026-12-08T20:29:30.330999Z",
+  "generated_at_utc": "2026-12-09T11:28:29.664509+00:00",
+  "snapshot_collected_at_utc": "2026-12-09T11:28:29.180539Z",
   "public_squad_gw": 14,
   "planning_squad_gw": 13,
   "planning_squad_scope": "pre_free_hit_public_baseline",
