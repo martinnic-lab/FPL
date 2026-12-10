@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-09T11:28:29.180539Z",
+  "collected_at_utc": "2026-12-10T06:16:54.379156Z",
   "latest_public_squad_gameweek": 14,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -315,7 +315,7 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 57
+      "current_market_price_tenths": 56
     },
     {
       "id": 31,
