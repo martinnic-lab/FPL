@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-11T01:35:31.646238Z",
+  "collected_at_utc": "2026-12-12T01:32:58.274858Z",
   "latest_public_squad_gameweek": 14,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -154,7 +154,7 @@
       "position": 12,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 48,
+      "current_market_price_tenths": 49,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -306,7 +306,7 @@
       "position": 1,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 39
+      "current_market_price_tenths": 38
     },
     {
       "id": 8,
@@ -324,15 +324,15 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 48
+      "current_market_price_tenths": 47
     },
     {
       "id": 268,
       "name": "King",
       "club": "FUL",
       "position": 3,
-      "status": "d",
-      "news": "Ankle injury - 75% chance of playing",
+      "status": "i",
+      "news": "Ankle injury - Expected back 16 Jan",
       "current_market_price_tenths": 52
     }
   ],

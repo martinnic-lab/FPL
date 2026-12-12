@@ -1,13 +1,13 @@
 {
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-11T01:35:32.200242+00:00",
+  "collected_at_utc": "2026-12-12T01:32:58.950435+00:00",
   "source": "https://fantasy.premierleague.com/api/entry/1580840/",
   "classic": [
     {
       "league_id": 1774,
       "league_name": "Fantasy Football Scout Members",
       "standings_source": "https://fantasy.premierleague.com/api/leagues-classic/1774/standings/",
-      "my_position": 8062,
+      "my_position": 8061,
       "my_total": null,
       "entries_fetched": 1000,
       "complete": false,
