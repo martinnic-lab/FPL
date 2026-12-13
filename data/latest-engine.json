@@ -1,31 +1,31 @@
 {
-  "current_weighted_points": 57.314,
+  "current_weighted_points": 53.072,
   "current_lineups": {
-    "15": {
+    "16": {
       "xi": [
-        496,
+        109,
         115,
         112,
         449,
         236,
         366,
-        68,
         154,
         411,
+        166,
         249,
-        166
+        68
       ],
       "bench": [
         31,
         8,
         268,
-        111
+        496
       ],
       "captain": 366,
       "vice": 411,
-      "expected": 57.314,
-      "bench_boost_increment": 2.07,
-      "triple_captain_increment": 8.487
+      "expected": 53.072,
+      "bench_boost_increment": 5.323,
+      "triple_captain_increment": 7.452
     }
   },
   "status": "lineup_only",
@@ -35,7 +35,6 @@
     "Static six-week squad: no future transfers, auto-sub simulation or chip sequencing.",
     "No Cumbres data used.",
     "Verified live bank, free transfers and selling prices required for affordable transfers.",
-    "Pre-Free-Hit public baseline only; check the editable squad, bank, and transfers.",
     "Only next GW is screened: official ep_next cannot legitimately be recycled into future gameweeks."
   ],
   "chip_screen": {
@@ -44,7 +43,7 @@
       "3xc"
     ],
     "weeks_considered": [
-      15
+      16
     ],
     "top_static_assignments": [],
     "free_hit_status": "used",
@@ -56,13 +55,13 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-12-12T01:32:58.749369+00:00",
-  "snapshot_collected_at_utc": "2026-12-12T01:32:58.274858Z",
-  "public_squad_gw": 14,
-  "planning_squad_gw": 13,
-  "planning_squad_scope": "pre_free_hit_public_baseline",
+  "generated_at_utc": "2026-12-13T00:10:35.110151+00:00",
+  "snapshot_collected_at_utc": "2026-12-13T00:10:34.626625Z",
+  "public_squad_gw": 15,
+  "planning_squad_gw": 15,
+  "planning_squad_scope": "post_deadline_public_only",
   "forecast_gameweeks": [
-    15
+    16
   ],
   "forecast_method": "uncalibrated_official_ep_next_next_gw_only",
   "live_team_verified": false,
