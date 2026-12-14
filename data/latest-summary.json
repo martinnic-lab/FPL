@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-13T13:30:29.802861Z",
+  "collected_at_utc": "2026-12-14T06:28:41.130550Z",
   "latest_public_squad_gameweek": 15,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -646,18 +646,18 @@
     },
     {
       "event": 15,
-      "points": 28,
-      "total_points": 835,
-      "rank": 3563051,
-      "rank_sort": 3583226,
-      "overall_rank": 1632885,
+      "points": 57,
+      "total_points": 864,
+      "rank": 3894215,
+      "rank_sort": 3904827,
+      "overall_rank": 1777027,
       "percentile_rank": 35,
-      "overall_rank_percentage": "14",
+      "overall_rank_percentage": "16",
       "bank": 3,
       "value": 1012,
       "event_transfers": 1,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 6
     }
   ],
   "used_chips": [
