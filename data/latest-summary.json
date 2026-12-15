@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-14T06:28:41.130550Z",
+  "collected_at_utc": "2026-12-15T05:13:38.889024Z",
   "latest_public_squad_gameweek": 15,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -34,7 +34,7 @@
       "position": 2,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 47,
+      "current_market_price_tenths": 46,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -71,9 +71,9 @@
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 53,
-      "status": "a",
-      "news": "",
-      "chance_next_round": 100
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "chance_next_round": 75
     },
     {
       "id": 449,
@@ -106,7 +106,7 @@
       "position": 8,
       "captain": true,
       "vice_captain": false,
-      "current_market_price_tenths": 80,
+      "current_market_price_tenths": 81,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -216,7 +216,7 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 47
+      "current_market_price_tenths": 46
     },
     {
       "id": 8,
@@ -241,8 +241,8 @@
       "name": "Van Hecke",
       "club": "TOT",
       "position": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "current_market_price_tenths": 53
     },
     {
@@ -270,7 +270,7 @@
       "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 80
+      "current_market_price_tenths": 81
     },
     {
       "id": 154,
@@ -648,10 +648,10 @@
       "event": 15,
       "points": 57,
       "total_points": 864,
-      "rank": 3894215,
-      "rank_sort": 3904827,
-      "overall_rank": 1777027,
-      "percentile_rank": 35,
+      "rank": 4329317,
+      "rank_sort": 4339939,
+      "overall_rank": 1823904,
+      "percentile_rank": 40,
       "overall_rank_percentage": "16",
       "bank": 3,
       "value": 1012,
