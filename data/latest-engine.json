@@ -5,15 +5,15 @@
       "xi": [
         109,
         115,
-        112,
         449,
+        68,
         236,
         366,
         154,
+        249,
         411,
         166,
-        249,
-        68
+        112
       ],
       "bench": [
         8,
@@ -55,8 +55,8 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-12-15T05:13:39.422535+00:00",
-  "snapshot_collected_at_utc": "2026-12-15T05:13:38.889024Z",
+  "generated_at_utc": "2026-12-16T03:45:40.676577+00:00",
+  "snapshot_collected_at_utc": "2026-12-16T03:45:40.185688Z",
   "public_squad_gw": 15,
   "planning_squad_gw": 15,
   "planning_squad_scope": "post_deadline_public_only",
