@@ -1,6 +1,6 @@
 {
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-17T15:07:15.353435+00:00",
+  "collected_at_utc": "2026-12-17T20:35:23.577380+00:00",
   "source": "https://fantasy.premierleague.com/api/entry/1580840/",
   "classic": [
     {
@@ -943,7 +943,7 @@
         {
           "rank": 115,
           "entry": 161540,
-          "team": "Mark's Team",
+          "team": "Congleton FC",
           "manager": "Mark Ainsworth",
           "total": 1005,
           "event_total": 68
