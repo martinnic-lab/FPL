@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-18T05:27:20.282965Z",
+  "collected_at_utc": "2026-12-18T15:02:50.706615Z",
   "latest_public_squad_gameweek": 15,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -167,9 +167,9 @@
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 53,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
-      "chance_next_round": 75
+      "status": "a",
+      "news": "",
+      "chance_next_round": 100
     },
     {
       "id": 31,
@@ -313,8 +313,8 @@
       "name": "Van Hecke",
       "club": "TOT",
       "position": 2,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "current_market_price_tenths": 53
     },
     {
