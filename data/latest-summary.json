@@ -1,61 +1,37 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-19T05:16:49.026613Z",
-  "latest_public_squad_gameweek": 15,
+  "collected_at_utc": "2026-12-19T14:14:20.995370Z",
+  "latest_public_squad_gameweek": 16,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
   "current_bank_verified": false,
   "current_free_transfers_verified": false,
   "current_selling_prices_verified": false,
-  "current_gameweek": 15,
-  "current_gameweek_finished": true,
-  "current_gameweek_data_checked": true,
-  "latest_public_squad_gameweek_finished": true,
-  "next_gameweek": 16,
-  "next_deadline_utc": "2026-12-19T11:00:00Z",
+  "current_gameweek": 16,
+  "current_gameweek_finished": false,
+  "current_gameweek_data_checked": false,
+  "latest_public_squad_gameweek_finished": false,
+  "next_gameweek": 17,
+  "next_deadline_utc": "2026-12-26T11:00:00Z",
   "squad": [
     {
-      "id": 496,
-      "name": "Kinsky",
-      "club": "TOT",
+      "id": 109,
+      "name": "Verbruggen",
+      "club": "BHA",
       "position": 1,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 45,
+      "current_market_price_tenths": 49,
       "status": "a",
       "news": "",
       "chance_next_round": null
-    },
-    {
-      "id": 115,
-      "name": "De Cuyper",
-      "club": "BHA",
-      "position": 2,
-      "captain": false,
-      "vice_captain": false,
-      "current_market_price_tenths": 57,
-      "status": "a",
-      "news": "",
-      "chance_next_round": null
-    },
-    {
-      "id": 449,
-      "name": "Hall",
-      "club": "NEW",
-      "position": 3,
-      "captain": false,
-      "vice_captain": false,
-      "current_market_price_tenths": 52,
-      "status": "a",
-      "news": "",
-      "chance_next_round": 100
     },
     {
       "id": 8,
       "name": "Calafiori",
       "club": "ARS",
-      "position": 4,
+      "position": 2,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 56,
@@ -64,13 +40,25 @@
       "chance_next_round": 100
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "club": "BOU",
-      "position": 5,
+      "id": 115,
+      "name": "De Cuyper",
+      "club": "BHA",
+      "position": 3,
+      "captain": true,
+      "vice_captain": false,
+      "current_market_price_tenths": 57,
+      "status": "a",
+      "news": "",
+      "chance_next_round": null
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "club": "SUN",
+      "position": 4,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 69,
+      "current_market_price_tenths": 41,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -79,7 +67,7 @@
       "id": 236,
       "name": "Dewsbury-Hall",
       "club": "EVE",
-      "position": 6,
+      "position": 5,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 67,
@@ -91,8 +79,8 @@
       "id": 366,
       "name": "Wirtz",
       "club": "LIV",
-      "position": 7,
-      "captain": true,
+      "position": 6,
+      "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 81,
       "status": "a",
@@ -103,7 +91,7 @@
       "id": 154,
       "name": "Palmer",
       "club": "CHE",
-      "position": 8,
+      "position": 7,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 95,
@@ -112,13 +100,25 @@
       "chance_next_round": 100
     },
     {
-      "id": 249,
-      "name": "Barry",
-      "club": "EVE",
+      "id": 68,
+      "name": "Tavernier",
+      "club": "BOU",
+      "position": 8,
+      "captain": false,
+      "vice_captain": false,
+      "current_market_price_tenths": 69,
+      "status": "a",
+      "news": "",
+      "chance_next_round": null
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "club": "BRE",
       "position": 9,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 57,
+      "current_market_price_tenths": 63,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -136,10 +136,34 @@
       "chance_next_round": 100
     },
     {
+      "id": 249,
+      "name": "Barry",
+      "club": "EVE",
+      "position": 11,
+      "captain": false,
+      "vice_captain": false,
+      "current_market_price_tenths": 57,
+      "status": "a",
+      "news": "",
+      "chance_next_round": null
+    },
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "club": "TOT",
+      "position": 12,
+      "captain": false,
+      "vice_captain": false,
+      "current_market_price_tenths": 45,
+      "status": "a",
+      "news": "",
+      "chance_next_round": null
+    },
+    {
       "id": 166,
       "name": "N.Jackson",
       "club": "AVL",
-      "position": 11,
+      "position": 13,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 71,
@@ -148,22 +172,10 @@
       "chance_next_round": null
     },
     {
-      "id": 109,
-      "name": "Verbruggen",
-      "club": "BHA",
-      "position": 12,
-      "captain": false,
-      "vice_captain": false,
-      "current_market_price_tenths": 49,
-      "status": "a",
-      "news": "",
-      "chance_next_round": null
-    },
-    {
-      "id": 112,
-      "name": "Van Hecke",
-      "club": "TOT",
-      "position": 13,
+      "id": 449,
+      "name": "Hall",
+      "club": "NEW",
+      "position": 14,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 52,
@@ -175,57 +187,27 @@
       "id": 31,
       "name": "Konsa",
       "club": "ARS",
-      "position": 14,
+      "position": 15,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 46,
       "status": "a",
       "news": "",
       "chance_next_round": 100
-    },
-    {
-      "id": 268,
-      "name": "King",
-      "club": "FUL",
-      "position": 15,
-      "captain": false,
-      "vice_captain": false,
-      "current_market_price_tenths": 51,
-      "status": "i",
-      "news": "Ankle injury - Expected back 16 Jan",
-      "chance_next_round": 0
     }
   ],
-  "latest_public_chip": null,
-  "planning_squad_gameweek": 15,
+  "latest_public_chip": "3xc",
+  "planning_squad_gameweek": 16,
   "planning_squad_scope": "post_deadline_public_only",
   "planning_squad": [
     {
-      "id": 496,
-      "name": "Kinsky",
-      "club": "TOT",
+      "id": 109,
+      "name": "Verbruggen",
+      "club": "BHA",
       "position": 1,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 45
-    },
-    {
-      "id": 115,
-      "name": "De Cuyper",
-      "club": "BHA",
-      "position": 2,
-      "status": "a",
-      "news": "",
-      "current_market_price_tenths": 57
-    },
-    {
-      "id": 449,
-      "name": "Hall",
-      "club": "NEW",
-      "position": 2,
-      "status": "a",
-      "news": "",
-      "current_market_price_tenths": 52
+      "current_market_price_tenths": 49
     },
     {
       "id": 8,
@@ -237,13 +219,22 @@
       "current_market_price_tenths": 56
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "club": "BOU",
-      "position": 3,
+      "id": 115,
+      "name": "De Cuyper",
+      "club": "BHA",
+      "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 69
+      "current_market_price_tenths": 57
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "club": "SUN",
+      "position": 2,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 41
     },
     {
       "id": 236,
@@ -273,13 +264,22 @@
       "current_market_price_tenths": 95
     },
     {
-      "id": 249,
-      "name": "Barry",
-      "club": "EVE",
-      "position": 4,
+      "id": 68,
+      "name": "Tavernier",
+      "club": "BOU",
+      "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 57
+      "current_market_price_tenths": 69
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "club": "BRE",
+      "position": 3,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 63
     },
     {
       "id": 411,
@@ -291,6 +291,24 @@
       "current_market_price_tenths": 158
     },
     {
+      "id": 249,
+      "name": "Barry",
+      "club": "EVE",
+      "position": 4,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 57
+    },
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "club": "TOT",
+      "position": 1,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 45
+    },
+    {
       "id": 166,
       "name": "N.Jackson",
       "club": "AVL",
@@ -300,18 +318,9 @@
       "current_market_price_tenths": 71
     },
     {
-      "id": 109,
-      "name": "Verbruggen",
-      "club": "BHA",
-      "position": 1,
-      "status": "a",
-      "news": "",
-      "current_market_price_tenths": 49
-    },
-    {
-      "id": 112,
-      "name": "Van Hecke",
-      "club": "TOT",
+      "id": 449,
+      "name": "Hall",
+      "club": "NEW",
       "position": 2,
       "status": "a",
       "news": "",
@@ -325,18 +334,25 @@
       "status": "a",
       "news": "",
       "current_market_price_tenths": 46
-    },
-    {
-      "id": 268,
-      "name": "King",
-      "club": "FUL",
-      "position": 3,
-      "status": "i",
-      "news": "Ankle injury - Expected back 16 Jan",
-      "current_market_price_tenths": 51
     }
   ],
   "confirmed_public_transfers_recent": [
+    {
+      "gameweek": 16,
+      "time": "2026-12-18T12:18:42.145864Z",
+      "out": "King",
+      "in": "O.Dango",
+      "out_cost_tenths": 52,
+      "in_cost_tenths": 63
+    },
+    {
+      "gameweek": 16,
+      "time": "2026-12-18T12:18:42.141588Z",
+      "out": "Van Hecke",
+      "in": "Hume",
+      "out_cost_tenths": 52,
+      "in_cost_tenths": 41
+    },
     {
       "gameweek": 15,
       "time": "2026-12-11T12:34:41.989888Z",
@@ -520,40 +536,9 @@
       "in": "Steele",
       "out_cost_tenths": 45,
       "in_cost_tenths": 40
-    },
-    {
-      "gameweek": 5,
-      "time": "2026-09-18T15:17:52.080202Z",
-      "out": "Kinsky",
-      "in": "Donnarumma",
-      "out_cost_tenths": 45,
-      "in_cost_tenths": 55
-    },
-    {
-      "gameweek": 5,
-      "time": "2026-09-18T15:17:52.079924Z",
-      "out": "Saka",
-      "in": "B.Fernandes",
-      "out_cost_tenths": 95,
-      "in_cost_tenths": 120
     }
   ],
   "recent_results": [
-    {
-      "event": 8,
-      "points": 57,
-      "total_points": 489,
-      "rank": 1703285,
-      "rank_sort": 1717468,
-      "overall_rank": 2921638,
-      "percentile_rank": 20,
-      "overall_rank_percentage": "26",
-      "bank": 3,
-      "value": 1009,
-      "event_transfers": 0,
-      "event_transfers_cost": 0,
-      "points_on_bench": 1
-    },
     {
       "event": 9,
       "points": 43,
@@ -658,6 +643,21 @@
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 2
+    },
+    {
+      "event": 16,
+      "points": 0,
+      "total_points": 868,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 1793065,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 3,
+      "value": 1010,
+      "event_transfers": 2,
+      "event_transfers_cost": 4,
+      "points_on_bench": 0
     }
   ],
   "used_chips": [
@@ -670,6 +670,11 @@
       "name": "freehit",
       "time": "2026-12-05T02:42:26.421581Z",
       "event": 14
+    },
+    {
+      "name": "3xc",
+      "time": "2026-12-19T00:45:23.681887Z",
+      "event": 16
     }
   ],
   "notes": [

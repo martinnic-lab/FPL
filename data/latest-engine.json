@@ -1,31 +1,31 @@
 {
-  "current_weighted_points": 58.946,
+  "current_weighted_points": 56.139,
   "current_lineups": {
-    "16": {
+    "17": {
       "xi": [
         109,
         115,
-        449,
-        68,
+        534,
         236,
         366,
-        154,
-        249,
+        68,
+        95,
         411,
+        249,
         166,
-        112
+        449
       ],
       "bench": [
+        154,
         8,
         31,
-        268,
         496
       ],
-      "captain": 366,
-      "vice": 411,
-      "expected": 58.946,
-      "bench_boost_increment": 6.358,
-      "triple_captain_increment": 7.452
+      "captain": 95,
+      "vice": 366,
+      "expected": 56.139,
+      "bench_boost_increment": 8.233,
+      "triple_captain_increment": 6.948
     }
   },
   "status": "lineup_only",
@@ -39,11 +39,10 @@
   ],
   "chip_screen": {
     "remaining_first_half_chips": [
-      "bboost",
-      "3xc"
+      "bboost"
     ],
     "weeks_considered": [
-      16
+      17
     ],
     "top_static_assignments": [],
     "free_hit_status": "used",
@@ -55,13 +54,13 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-12-19T05:16:49.522373+00:00",
-  "snapshot_collected_at_utc": "2026-12-19T05:16:49.026613Z",
-  "public_squad_gw": 15,
-  "planning_squad_gw": 15,
+  "generated_at_utc": "2026-12-19T14:14:21.377120+00:00",
+  "snapshot_collected_at_utc": "2026-12-19T14:14:20.995370Z",
+  "public_squad_gw": 16,
+  "planning_squad_gw": 16,
   "planning_squad_scope": "post_deadline_public_only",
   "forecast_gameweeks": [
-    16
+    17
   ],
   "forecast_method": "uncalibrated_official_ep_next_next_gw_only",
   "live_team_verified": false,
