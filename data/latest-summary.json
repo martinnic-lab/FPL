@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-18T20:33:07.203134Z",
+  "collected_at_utc": "2026-12-19T05:16:49.026613Z",
   "latest_public_squad_gameweek": 15,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -166,7 +166,7 @@
       "position": 13,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 53,
+      "current_market_price_tenths": 52,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -190,7 +190,7 @@
       "position": 15,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 52,
+      "current_market_price_tenths": 51,
       "status": "i",
       "news": "Ankle injury - Expected back 16 Jan",
       "chance_next_round": 0
@@ -315,7 +315,7 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 53
+      "current_market_price_tenths": 52
     },
     {
       "id": 31,
@@ -333,7 +333,7 @@
       "position": 3,
       "status": "i",
       "news": "Ankle injury - Expected back 16 Jan",
-      "current_market_price_tenths": 52
+      "current_market_price_tenths": 51
     }
   ],
   "confirmed_public_transfers_recent": [
