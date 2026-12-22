@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-21T17:56:24.631530Z",
+  "collected_at_utc": "2026-12-22T06:46:32.609076Z",
   "latest_public_squad_gameweek": 16,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -22,7 +22,7 @@
       "position": 1,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 49,
+      "current_market_price_tenths": 50,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -34,7 +34,7 @@
       "position": 2,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 56,
+      "current_market_price_tenths": 55,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -106,7 +106,7 @@
       "position": 8,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 69,
+      "current_market_price_tenths": 68,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -207,7 +207,7 @@
       "position": 1,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 49
+      "current_market_price_tenths": 50
     },
     {
       "id": 8,
@@ -216,7 +216,7 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 56
+      "current_market_price_tenths": 55
     },
     {
       "id": 115,
@@ -270,7 +270,7 @@
       "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 69
+      "current_market_price_tenths": 68
     },
     {
       "id": 95,
@@ -646,18 +646,18 @@
     },
     {
       "event": 16,
-      "points": 91,
-      "total_points": 955,
-      "rank": 966451,
-      "rank_sort": 970803,
-      "overall_rank": 1502898,
+      "points": 92,
+      "total_points": 956,
+      "rank": 1112257,
+      "rank_sort": 1117040,
+      "overall_rank": 1561812,
       "percentile_rank": 10,
-      "overall_rank_percentage": "13",
+      "overall_rank_percentage": "14",
       "bank": 3,
       "value": 1010,
       "event_transfers": 2,
       "event_transfers_cost": 4,
-      "points_on_bench": 10
+      "points_on_bench": 12
     }
   ],
   "used_chips": [
