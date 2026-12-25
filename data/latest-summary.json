@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-24T21:19:10.332832Z",
+  "collected_at_utc": "2026-12-25T06:05:08.258255Z",
   "latest_public_squad_gameweek": 16,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -190,7 +190,7 @@
       "position": 15,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 46,
+      "current_market_price_tenths": 45,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -333,7 +333,7 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 46
+      "current_market_price_tenths": 45
     }
   ],
   "confirmed_public_transfers_recent": [
