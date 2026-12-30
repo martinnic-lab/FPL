@@ -1,5 +1,5 @@
 {
-  "current_weighted_points": 66.072,
+  "current_weighted_points": 68.811,
   "current_lineups": {
     "19": {
       "xi": [
@@ -23,8 +23,8 @@
       ],
       "captain": 411,
       "vice": 115,
-      "expected": 66.072,
-      "bench_boost_increment": 8.137,
+      "expected": 68.811,
+      "bench_boost_increment": 8.655,
       "triple_captain_increment": 8.073
     }
   },
@@ -54,8 +54,8 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2026-12-30T16:09:12.654385+00:00",
-  "snapshot_collected_at_utc": "2026-12-30T16:09:12.191744Z",
+  "generated_at_utc": "2026-12-30T22:07:50.594567+00:00",
+  "snapshot_collected_at_utc": "2026-12-30T22:07:50.238887Z",
   "public_squad_gw": 18,
   "planning_squad_gw": 18,
   "planning_squad_scope": "post_deadline_public_only",
