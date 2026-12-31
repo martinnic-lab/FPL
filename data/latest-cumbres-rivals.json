@@ -2,16 +2,16 @@
   "entry_id": 1580840,
   "league_id": 602612,
   "league_name": "7ma Fantasy PL Cumbresina",
-  "collected_at_utc": "2026-12-31T06:27:18.304880+00:00",
+  "collected_at_utc": "2026-12-31T16:26:52.442582+00:00",
   "public_picks_gameweek": 18,
-  "current_gameweek_finished": false,
+  "current_gameweek_finished": true,
   "private_live_squad_verified": false,
   "standings": [
     {
       "rank": 1,
       "entry": 4917458,
       "team": "Lumori F.C",
-      "total": 1179,
+      "total": 1185,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -447,7 +447,7 @@
       "rank": 9,
       "entry": 4679234,
       "team": "Erizera FC",
-      "total": 1104,
+      "total": 1107,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -816,7 +816,7 @@
       "rank": 16,
       "entry": 6915320,
       "team": "FC Village",
-      "total": 1044,
+      "total": 1049,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -872,7 +872,7 @@
       "rank": 17,
       "entry": 4779604,
       "team": "El Fiura",
-      "total": 1042,
+      "total": 1044,
       "captain": "Haaland",
       "captain_id": 411,
       "squad_player_ids": [
@@ -926,7 +926,7 @@
       "rank": 18,
       "entry": 2981231,
       "team": "Pulginha FC",
-      "total": 1034,
+      "total": 1036,
       "captain": "Isak",
       "captain_id": 379,
       "squad_player_ids": [
