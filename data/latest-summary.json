@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2026-12-31T16:26:41.496096Z",
+  "collected_at_utc": "2027-01-01T06:58:39.801689Z",
   "latest_public_squad_gameweek": 18,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
@@ -82,7 +82,7 @@
       "position": 6,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 80,
+      "current_market_price_tenths": 81,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -178,7 +178,7 @@
       "position": 14,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 45,
+      "current_market_price_tenths": 44,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -252,7 +252,7 @@
       "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 80
+      "current_market_price_tenths": 81
     },
     {
       "id": 154,
@@ -324,7 +324,7 @@
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 45
+      "current_market_price_tenths": 44
     },
     {
       "id": 534,
