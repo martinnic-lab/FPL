@@ -1,7 +1,7 @@
 {
-  "current_weighted_points": 70.467,
+  "current_weighted_points": 59.306,
   "current_lineups": {
-    "19": {
+    "20": {
       "xi": [
         109,
         115,
@@ -9,23 +9,23 @@
         127,
         366,
         154,
-        95,
         411,
         166,
-        249,
+        165,
+        144,
         534
       ],
       "bench": [
+        95,
         87,
         68,
-        31,
         496
       ],
       "captain": 411,
-      "vice": 115,
-      "expected": 70.467,
-      "bench_boost_increment": 8.655,
-      "triple_captain_increment": 8.073
+      "vice": 127,
+      "expected": 59.306,
+      "bench_boost_increment": 9.36,
+      "triple_captain_increment": 6.272
     }
   },
   "status": "lineup_only",
@@ -38,12 +38,8 @@
     "Only next GW is screened: official ep_next cannot legitimately be recycled into future gameweeks."
   ],
   "chip_screen": {
-    "remaining_first_half_chips": [
-      "bboost"
-    ],
-    "weeks_considered": [
-      19
-    ],
+    "remaining_first_half_chips": [],
+    "weeks_considered": [],
     "top_static_assignments": [],
     "free_hit_status": "used",
     "warnings": [
@@ -54,13 +50,13 @@
     ],
     "status": "insufficient_future_forecasts_for_chip_scheduling"
   },
-  "generated_at_utc": "2027-01-01T16:44:03.446267+00:00",
-  "snapshot_collected_at_utc": "2027-01-01T16:44:02.922007Z",
-  "public_squad_gw": 18,
-  "planning_squad_gw": 18,
+  "generated_at_utc": "2027-01-02T06:24:33.645049+00:00",
+  "snapshot_collected_at_utc": "2027-01-02T06:24:33.230122Z",
+  "public_squad_gw": 19,
+  "planning_squad_gw": 19,
   "planning_squad_scope": "post_deadline_public_only",
   "forecast_gameweeks": [
-    19
+    20
   ],
   "forecast_method": "uncalibrated_official_ep_next_next_gw_only",
   "live_team_verified": false,

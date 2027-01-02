@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "entry_id": 1580840,
-  "collected_at_utc": "2027-01-01T16:44:02.922007Z",
-  "latest_public_squad_gameweek": 18,
+  "collected_at_utc": "2027-01-02T06:24:33.230122Z",
+  "latest_public_squad_gameweek": 19,
   "squad_scope": "post_deadline_public_only",
   "live_predeadline_team_verified": false,
   "current_bank_verified": false,
   "current_free_transfers_verified": false,
   "current_selling_prices_verified": false,
-  "current_gameweek": 18,
-  "current_gameweek_finished": true,
-  "current_gameweek_data_checked": true,
-  "latest_public_squad_gameweek_finished": true,
-  "next_gameweek": 19,
-  "next_deadline_utc": "2027-01-01T18:30:00Z",
+  "current_gameweek": 19,
+  "current_gameweek_finished": false,
+  "current_gameweek_data_checked": false,
+  "latest_public_squad_gameweek_finished": false,
+  "next_gameweek": 20,
+  "next_deadline_utc": "2027-01-05T18:00:00Z",
   "squad": [
     {
       "id": 109,
@@ -80,9 +80,9 @@
       "name": "Wirtz",
       "club": "LIV",
       "position": 6,
-      "captain": false,
+      "captain": true,
       "vice_captain": false,
-      "current_market_price_tenths": 81,
+      "current_market_price_tenths": 82,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -93,7 +93,7 @@
       "club": "CHE",
       "position": 7,
       "captain": false,
-      "vice_captain": true,
+      "vice_captain": false,
       "current_market_price_tenths": 95,
       "status": "a",
       "news": "",
@@ -106,19 +106,7 @@
       "position": 8,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 66,
-      "status": "a",
-      "news": "",
-      "chance_next_round": null
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "club": "BRE",
-      "position": 9,
-      "captain": false,
-      "vice_captain": false,
-      "current_market_price_tenths": 64,
+      "current_market_price_tenths": 65,
       "status": "a",
       "news": "",
       "chance_next_round": null
@@ -127,8 +115,8 @@
       "id": 411,
       "name": "Haaland",
       "club": "MCI",
-      "position": 10,
-      "captain": true,
+      "position": 9,
+      "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 159,
       "status": "a",
@@ -139,13 +127,25 @@
       "id": 166,
       "name": "N.Jackson",
       "club": "AVL",
-      "position": 11,
+      "position": 10,
       "captain": false,
       "vice_captain": false,
       "current_market_price_tenths": 70,
       "status": "a",
       "news": "",
       "chance_next_round": null
+    },
+    {
+      "id": 165,
+      "name": "João Pedro",
+      "club": "CHE",
+      "position": 11,
+      "captain": false,
+      "vice_captain": true,
+      "current_market_price_tenths": 79,
+      "status": "a",
+      "news": "",
+      "chance_next_round": 100
     },
     {
       "id": 496,
@@ -160,25 +160,25 @@
       "chance_next_round": null
     },
     {
-      "id": 249,
-      "name": "Barry",
-      "club": "EVE",
+      "id": 95,
+      "name": "O.Dango",
+      "club": "BRE",
       "position": 13,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 56,
+      "current_market_price_tenths": 64,
       "status": "a",
       "news": "",
       "chance_next_round": null
     },
     {
-      "id": 31,
-      "name": "Konsa",
-      "club": "ARS",
+      "id": 144,
+      "name": "Gusto",
+      "club": "CHE",
       "position": 14,
       "captain": false,
       "vice_captain": false,
-      "current_market_price_tenths": 44,
+      "current_market_price_tenths": 47,
       "status": "a",
       "news": "",
       "chance_next_round": 100
@@ -196,8 +196,8 @@
       "chance_next_round": null
     }
   ],
-  "latest_public_chip": null,
-  "planning_squad_gameweek": 18,
+  "latest_public_chip": "bboost",
+  "planning_squad_gameweek": 19,
   "planning_squad_scope": "post_deadline_public_only",
   "planning_squad": [
     {
@@ -252,7 +252,7 @@
       "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 81
+      "current_market_price_tenths": 82
     },
     {
       "id": 154,
@@ -270,16 +270,7 @@
       "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 66
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "club": "BRE",
-      "position": 3,
-      "status": "a",
-      "news": "",
-      "current_market_price_tenths": 64
+      "current_market_price_tenths": 65
     },
     {
       "id": 411,
@@ -300,6 +291,15 @@
       "current_market_price_tenths": 70
     },
     {
+      "id": 165,
+      "name": "João Pedro",
+      "club": "CHE",
+      "position": 4,
+      "status": "a",
+      "news": "",
+      "current_market_price_tenths": 79
+    },
+    {
       "id": 496,
       "name": "Kinsky",
       "club": "TOT",
@@ -309,22 +309,22 @@
       "current_market_price_tenths": 45
     },
     {
-      "id": 249,
-      "name": "Barry",
-      "club": "EVE",
-      "position": 4,
+      "id": 95,
+      "name": "O.Dango",
+      "club": "BRE",
+      "position": 3,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 56
+      "current_market_price_tenths": 64
     },
     {
-      "id": 31,
-      "name": "Konsa",
-      "club": "ARS",
+      "id": 144,
+      "name": "Gusto",
+      "club": "CHE",
       "position": 2,
       "status": "a",
       "news": "",
-      "current_market_price_tenths": 44
+      "current_market_price_tenths": 47
     },
     {
       "id": 534,
@@ -337,6 +337,22 @@
     }
   ],
   "confirmed_public_transfers_recent": [
+    {
+      "gameweek": 19,
+      "time": "2026-12-31T00:11:48.876088Z",
+      "out": "Konsa",
+      "in": "Gusto",
+      "out_cost_tenths": 44,
+      "in_cost_tenths": 47
+    },
+    {
+      "gameweek": 19,
+      "time": "2026-12-31T00:11:48.871398Z",
+      "out": "Barry",
+      "in": "João Pedro",
+      "out_cost_tenths": 56,
+      "in_cost_tenths": 78
+    },
     {
       "gameweek": 18,
       "time": "2026-12-27T19:40:28.672079Z",
@@ -520,40 +536,9 @@
       "in": "Tavernier",
       "out_cost_tenths": 117,
       "in_cost_tenths": 63
-    },
-    {
-      "gameweek": 7,
-      "time": "2026-10-13T05:26:01.655862Z",
-      "out": "Gibbs-White",
-      "in": "Cherki",
-      "out_cost_tenths": 80,
-      "in_cost_tenths": 78
-    },
-    {
-      "gameweek": 5,
-      "time": "2026-09-18T15:17:52.080908Z",
-      "out": "Rogers",
-      "in": "Dewsbury-Hall",
-      "out_cost_tenths": 77,
-      "in_cost_tenths": 65
     }
   ],
   "recent_results": [
-    {
-      "event": 11,
-      "points": 31,
-      "total_points": 638,
-      "rank": 7658626,
-      "rank_sort": 7678794,
-      "overall_rank": 2726618,
-      "percentile_rank": 70,
-      "overall_rank_percentage": "24",
-      "bank": 23,
-      "value": 1012,
-      "event_transfers": 1,
-      "event_transfers_cost": 0,
-      "points_on_bench": 3
-    },
     {
       "event": 12,
       "points": 48,
@@ -658,6 +643,21 @@
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 6
+    },
+    {
+      "event": 19,
+      "points": 0,
+      "total_points": 1072,
+      "rank": 11128608,
+      "rank_sort": 11168205,
+      "overall_rank": 2158972,
+      "percentile_rank": 100,
+      "overall_rank_percentage": "19",
+      "bank": 2,
+      "value": 1010,
+      "event_transfers": 2,
+      "event_transfers_cost": 4,
+      "points_on_bench": 0
     }
   ],
   "used_chips": [
@@ -675,6 +675,11 @@
       "name": "3xc",
       "time": "2026-12-19T00:45:23.681887Z",
       "event": 16
+    },
+    {
+      "name": "bboost",
+      "time": "2026-12-29T20:09:14.417651Z",
+      "event": 19
     }
   ],
   "notes": [
